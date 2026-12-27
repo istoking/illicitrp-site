@@ -1,143 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Stylised city boulevard at sunset">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#100a1c"/>
-      <stop offset=".45" stop-color="#3a1229"/>
-      <stop offset=".75" stop-color="#a52a2e"/>
-      <stop offset="1" stop-color="#ff7a33"/>
-    </linearGradient>
-    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#ffd27a"/>
-      <stop offset=".55" stop-color="#ff7a2f"/>
-      <stop offset="1" stop-color="#ff3b30" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#18111c"/>
-      <stop offset="1" stop-color="#050507"/>
-    </linearGradient>
-    <linearGradient id="tower" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1c1426"/>
-      <stop offset="1" stop-color="#0b0810"/>
-    </linearGradient>
-    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ff7a33" stop-opacity="0"/>
-      <stop offset="1" stop-color="#ff5a26" stop-opacity=".35"/>
-    </linearGradient>
-    <pattern id="win" width="16" height="22" patternUnits="userSpaceOnUse">
-      <rect width="16" height="22" fill="none"/>
-      <rect x="3" y="5" width="6" height="9" fill="#ffb35c" opacity=".55"/>
-    </pattern>
-    <pattern id="win2" width="12" height="18" patternUnits="userSpaceOnUse">
-      <rect x="2" y="4" width="5" height="7" fill="#ff7a33" opacity=".35"/>
-    </pattern>
-    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
-    <filter id="soft"><feGaussianBlur stdDeviation="3"/></filter>
-  </defs>
-
-  <rect width="800" height="600" fill="url(#sky)"/>
-  <circle cx="545" cy="330" r="190" fill="url(#sun)"/>
-  <circle cx="545" cy="330" r="86" fill="#ffcf87" opacity=".9"/>
-  <g fill="#2a1226" opacity=".55">
-    <ellipse cx="210" cy="150" rx="190" ry="16"/>
-    <ellipse cx="590" cy="110" rx="150" ry="11"/>
-    <ellipse cx="420" cy="205" rx="120" ry="9"/>
-  </g>
-
-  <!-- distant skyline -->
-  <g fill="#1a1022" opacity=".85">
-    <rect x="20" y="250" width="58" height="230"/>
-    <rect x="92" y="200" width="44" height="280"/>
-    <rect x="150" y="290" width="70" height="190"/>
-    <rect x="238" y="170" width="52" height="310"/>
-    <rect x="304" y="240" width="66" height="240"/>
-    <rect x="586" y="220" width="50" height="260"/>
-    <rect x="648" y="160" width="64" height="320"/>
-    <rect x="722" y="260" width="60" height="220"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Muscle car on a neon boulevard at sunset">
+<defs>
+  <linearGradient id="c-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070611"/><stop offset=".35" stop-color="#1a0b26"/><stop offset=".6" stop-color="#541533"/><stop offset=".78" stop-color="#c12d2c"/><stop offset=".92" stop-color="#ff7a33"/><stop offset="1" stop-color="#ffb25c"/></linearGradient>
+  <radialGradient id="c-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff0c2"/><stop offset=".35" stop-color="#ffc36b"/><stop offset=".72" stop-color="#ff6a2e" stop-opacity=".85"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient>
+  <linearGradient id="c-road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1522"/><stop offset=".35" stop-color="#150d16"/><stop offset="1" stop-color="#050407"/></linearGradient>
+  <linearGradient id="c-tower" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b1830"/><stop offset="1" stop-color="#0e0a16"/></linearGradient>
+  <linearGradient id="c-carbody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a444d"/><stop offset=".18" stop-color="#221e25"/><stop offset=".55" stop-color="#121016"/><stop offset="1" stop-color="#050507"/></linearGradient>
+  <linearGradient id="c-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b3550"/><stop offset=".5" stop-color="#1a1322"/><stop offset="1" stop-color="#090711"/></linearGradient>
+  <linearGradient id="c-roof" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb25c" stop-opacity=".05"/><stop offset=".45" stop-color="#ffd9a0" stop-opacity=".7"/><stop offset="1" stop-color="#ff7a33" stop-opacity=".1"/></linearGradient>
+  <radialGradient id="c-lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe2ad" stop-opacity=".95"/><stop offset=".25" stop-color="#ffb25c" stop-opacity=".45"/><stop offset="1" stop-color="#ff7a33" stop-opacity="0"/></radialGradient>
+  <radialGradient id="c-vig" cx=".5" cy=".46" r=".72"><stop offset=".52" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".74"/></radialGradient>
+  <pattern id="c-win" width="26" height="36" patternUnits="userSpaceOnUse"><rect x="5" y="8" width="10" height="15" fill="#ffb35c" opacity=".55"/></pattern>
+  <pattern id="c-win2" width="34" height="44" patternUnits="userSpaceOnUse"><rect x="7" y="10" width="12" height="18" fill="#ff8a3c" opacity=".34"/><rect x="23" y="10" width="6" height="18" fill="#ffe2ad" opacity=".2"/></pattern>
+  <filter id="c-blur-lg" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="c-blur-md" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="c-grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".11"/></feComponentTransfer></filter>
+  
+  
+<g id="c-palm">
+  <path d="M0 0 C-70 -58 -170 -74 -236 -38 C-160 -52 -78 -32 -12 14 Z"/>
+  <path d="M0 0 C-44 -92 -134 -138 -220 -134 C-140 -106 -66 -52 -8 14 Z"/>
+  <path d="M0 0 C-6 -102 36 -176 110 -206 C66 -150 32 -74 10 12 Z"/>
+  <path d="M0 0 C74 -64 166 -80 244 -50 C166 -60 82 -30 14 14 Z"/>
+  <path d="M0 0 C54 -32 112 -24 164 14 C112 -6 58 -2 8 20 Z"/>
+  <path d="M0 0 C-30 18 -66 40 -108 48 C-70 26 -40 8 -10 -10 Z"/>
+</g>
+  
+<g id="c-car">
+  <ellipse cx="330" cy="236" rx="300" ry="20" fill="#000" opacity=".65" filter="url(#c-blur-md)"/>
+  <path d="M22 200 L32 152 C42 132 82 122 138 114 L204 54 C238 28 310 16 388 14 L520 24 C562 28 594 44 618 78 L664 116 C706 128 730 144 738 168 L740 204 Z" fill="url(#c-carbody)"/>
+  <path d="M214 60 C246 34 310 24 386 22 L518 32 C558 36 584 50 606 78 L540 68 C468 52 312 48 250 68 Z" fill="url(#c-roof)"/>
+  <path d="M50 160 C190 132 470 122 706 150" stroke="#f4efe6" stroke-opacity=".16" stroke-width="4" fill="none"/>
+  <path d="M70 170 C220 146 500 138 724 162" stroke="#ff7a33" stroke-opacity=".24" stroke-width="3" fill="none"/>
+  <path d="M250 60 C292 38 366 32 414 36 L426 96 L228 98 Z" fill="url(#c-glass)" stroke="#ffcf87" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M448 36 L524 42 C552 46 576 58 594 76 L448 96 Z" fill="url(#c-glass)" stroke="#ffcf87" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M436 96 L426 210 M224 98 L212 210" stroke="#000" stroke-opacity=".6" stroke-width="3"/>
+  <rect x="470" y="120" width="46" height="10" rx="5" fill="#08070a" stroke="#f4efe6" stroke-opacity=".25"/>
+  <rect x="690" y="140" width="52" height="46" rx="6" fill="#070608" stroke="#f4efe6" stroke-opacity=".2"/>
+  <rect x="8" y="186" width="52" height="18" rx="8" fill="#8c8b90"/>
+  <rect x="716" y="184" width="44" height="18" rx="8" fill="#a5a3a8"/>
+  <rect x="26" y="146" width="58" height="13" rx="6" fill="#ff3131"/>
+  <rect x="16" y="138" width="92" height="34" rx="14" fill="#ff3131" opacity=".4" filter="url(#c-blur-md)"/>
+  <rect x="700" y="128" width="34" height="16" rx="7" fill="#fff3cf"/>
+  <g>
+    <circle cx="172" cy="208" r="60" fill="#040406"/><circle cx="172" cy="208" r="42" fill="#16131a" stroke="#f4efe6" stroke-opacity=".24" stroke-width="3"/><circle cx="172" cy="208" r="14" fill="#3b333c"/>
+    <g stroke="#f4efe6" stroke-opacity=".32" stroke-width="4"><path d="M172 170 V246 M134 208 H210 M145 181 L199 235 M199 181 L145 235"/></g>
   </g>
   <g>
-    <rect x="92" y="200" width="44" height="280" fill="url(#win2)"/>
-    <rect x="238" y="170" width="52" height="310" fill="url(#win)"/>
-    <rect x="648" y="160" width="64" height="320" fill="url(#win)"/>
+    <circle cx="604" cy="208" r="60" fill="#040406"/><circle cx="604" cy="208" r="42" fill="#16131a" stroke="#f4efe6" stroke-opacity=".24" stroke-width="3"/><circle cx="604" cy="208" r="14" fill="#3b333c"/>
+    <g stroke="#f4efe6" stroke-opacity=".32" stroke-width="4"><path d="M604 170 V246 M566 208 H642 M577 181 L631 235 M631 181 L577 235"/></g>
   </g>
-
-  <!-- hero towers -->
-  <g>
-    <rect x="350" y="215" width="96" height="265" fill="url(#tower)"/>
-    <rect x="358" y="180" width="30" height="35" fill="#120c1a"/>
-    <polygon points="392,180 392,145 396,145 396,180" fill="#ff5a36"/>
-    <rect x="350" y="215" width="96" height="265" fill="url(#win)"/>
-    <rect x="466" y="255" width="112" height="225" fill="url(#tower)"/>
-    <rect x="478" y="272" width="88" height="190" fill="url(#win2)"/>
-  </g>
-
-  <!-- horizon haze -->
-  <rect x="0" y="380" width="800" height="100" fill="url(#haze)"/>
-
-  <!-- road -->
-  <rect x="0" y="468" width="800" height="132" fill="url(#road)"/>
-  <polygon points="380,468 420,468 560,600 240,600" fill="#20131c" opacity=".55"/>
-  <g stroke="#ffb35c" stroke-width="4" opacity=".5">
-    <line x1="400" y1="480" x2="400" y2="500"/>
-    <line x1="400" y1="520" x2="400" y2="552"/>
-    <line x1="402" y1="578" x2="402" y2="620"/>
-  </g>
-  <!-- sun reflection on wet asphalt -->
-  <ellipse cx="545" cy="520" rx="95" ry="7" fill="#ff8a3c" opacity=".28" filter="url(#soft)"/>
-  <ellipse cx="545" cy="560" rx="150" ry="9" fill="#ff5a26" opacity=".16" filter="url(#blur)"/>
-
-  <!-- skyline strip above road -->
-  <g fill="#0c0812">
-    <rect x="0" y="440" width="240" height="30"/>
-    <rect x="540" y="430" width="260" height="40"/>
-  </g>
-
-  <!-- palm tree silhouette -->
-  <g fill="#07060a">
-    <path d="M148 474 C154 400 150 340 134 286 L142 284 C160 342 166 402 162 474 Z"/>
-    <g transform="translate(138 286)">
-      <path d="M0 0 C-40 -34 -92 -42 -128 -22 C-88 -30 -42 -18 -6 8 Z"/>
-      <path d="M0 0 C-26 -52 -76 -78 -124 -78 C-80 -60 -38 -30 -4 8 Z"/>
-      <path d="M0 0 C4 -58 34 -96 82 -112 C44 -82 20 -40 6 6 Z"/>
-      <path d="M0 0 C42 -36 94 -44 136 -28 C92 -34 46 -16 8 8 Z"/>
-      <path d="M0 0 C30 -18 62 -14 92 8 C64 -4 34 -2 4 12 Z"/>
-      <path d="M0 0 C-16 10 -36 22 -58 26 C-38 14 -22 4 -6 -6 Z"/>
-    </g>
-  </g>
-  <g fill="#07060a">
-    <path d="M714 480 C708 420 710 380 722 340 L729 342 C719 382 718 420 724 480 Z"/>
-    <g transform="translate(725 340) scale(.62)">
-      <path d="M0 0 C-40 -34 -92 -42 -128 -22 C-88 -30 -42 -18 -6 8 Z"/>
-      <path d="M0 0 C-26 -52 -76 -78 -124 -78 C-80 -60 -38 -30 -4 8 Z"/>
-      <path d="M0 0 C4 -58 34 -96 82 -112 C44 -82 20 -40 6 6 Z"/>
-      <path d="M0 0 C42 -36 94 -44 136 -28 C92 -34 46 -16 8 8 Z"/>
-      <path d="M0 0 C30 -18 62 -14 92 8 C64 -4 34 -2 4 12 Z"/>
-    </g>
-  </g>
-
-  <!-- street lamps -->
-  <g stroke="#07060a" stroke-width="4" fill="none">
-    <path d="M640 470 L640 300 L676 276"/>
-    <path d="M64 480 L64 330"/>
-  </g>
-  <circle cx="678" cy="276" r="26" fill="#ff9a4a" opacity=".22" filter="url(#blur)"/>
-  <circle cx="678" cy="276" r="6" fill="#ffd8a1"/>
-  <rect x="46" y="322" width="36" height="10" rx="5" fill="#07060a"/>
-  <rect x="50" y="334" width="28" height="8" rx="4" fill="#ffd8a1" opacity=".7"/>
-
-  <!-- car silhouette -->
-  <g>
-    <ellipse cx="380" cy="524" rx="150" ry="10" fill="#000" opacity=".5" filter="url(#soft)"/>
-    <path d="M236 520 C238 505 252 496 282 492 L318 466 C338 452 406 448 438 460 L480 486 C500 490 512 498 514 512 L510 522 L244 524 Z" fill="#08070b"/>
-    <path d="M326 466 C344 456 398 454 426 463 L454 482 L314 482 Z" fill="#3a2430" opacity=".8"/>
-    <circle cx="292" cy="522" r="20" fill="#050507"/>
-    <circle cx="292" cy="522" r="10" fill="#3a3238"/>
-    <circle cx="464" cy="518" r="20" fill="#050507"/>
-    <circle cx="464" cy="518" r="10" fill="#3a3238"/>
-    <rect x="506" y="498" width="12" height="7" rx="3" fill="#fff1d2"/>
-    <rect x="238" y="500" width="12" height="6" rx="3" fill="#ff3131"/>
-    <ellipse cx="520" cy="520" rx="48" ry="7" fill="#ffe2ad" opacity=".28" filter="url(#soft)"/>
-  </g>
-
-  <!-- film grain + vignette -->
-  <rect width="800" height="600" fill="#000" opacity=".22" style="mix-blend-mode:multiply" filter="url(#blur)"/>
-</svg>
+</g>
+</defs>
+  <rect width="800" height="600" fill="url(#c-sky)"/>
+  <circle cx="560" cy="330" r="260" fill="url(#c-sun)" opacity=".9"/><circle cx="560" cy="350" r="100" fill="#ffcf87" opacity=".92"/>
+  <g fill="#24102f" opacity=".5" filter="url(#c-blur-lg)"><ellipse cx="180" cy="110" rx="260" ry="26"/><ellipse cx="620" cy="90" rx="220" ry="20"/></g>
+  <g fill="#180f24" opacity=".92"><rect x="0" y="330" width="60" height="130"/><rect x="90" y="290" width="44" height="170"/><rect x="660" y="320" width="58" height="140"/><rect x="730" y="300" width="70" height="160"/></g>
+  <g><rect x="28" y="240" width="90" height="220" fill="url(#c-tower)"/><rect x="36" y="250" width="74" height="200" fill="url(#c-win)"/>
+  <rect x="150" y="190" width="78" height="270" fill="url(#c-tower)"/><rect x="158" y="200" width="62" height="250" fill="url(#c-win2)"/>
+  <rect x="580" y="210" width="90" height="250" fill="url(#c-tower)"/><rect x="588" y="220" width="74" height="230" fill="url(#c-win)"/>
+  <rect x="690" y="250" width="80" height="210" fill="url(#c-tower)"/><rect x="698" y="260" width="64" height="190" fill="url(#c-win2)"/>
+  <rect x="238" y="170" width="16" height="140" rx="6" fill="#140b16"/><rect x="243" y="180" width="6" height="120" rx="3" fill="#ff3b30"/><rect x="228" y="160" width="36" height="160" rx="12" fill="#ff3b30" opacity=".3" filter="url(#c-blur-md)"/></g>
+  <rect x="0" y="440" width="800" height="160" fill="url(#c-road)"/>
+  <polygon points="330,440 470,440 620,600 180,600" fill="#24121c" opacity=".68"/>
+  <g fill="#ffcf87" opacity=".55"><polygon points="392,462 402,462 412,492 386,492"/><polygon points="414,516 428,516 442,560 392,560"/></g>
+  <ellipse cx="560" cy="520" rx="150" ry="14" fill="#ff8a3c" opacity=".22" filter="url(#c-blur-lg)"/>
+  <g fill="#060509"><path d="M96 460 C108 360 102 260 78 180 L96 176 C122 260 128 360 122 460 Z"/><use href="#c-palm" transform="translate(88 178) scale(.9)"/></g>
+  <g transform="translate(220 300) scale(.72)"><use href="#c-car"/></g>
+  <rect width="800" height="600" filter="url(#c-grain)" opacity=".85"/><rect width="800" height="600" fill="url(#c-vig)"/></svg>

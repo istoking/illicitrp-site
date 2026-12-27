@@ -1,8 +1,8 @@
 {
   "server_name": "Illicit Roleplay (IRP)",
-  "environment": "Production",
-  "status": "live",
-  "message": "Welcome to IRP. Status updates will appear here.",
+  "environment": "Pre-launch",
+  "status": "development",
+  "message": "IRP is in active development and not yet online. Launch date to be announced.",
   "players": null,
   "max_players": null,
   "last_updated_utc": "2026-02-14T04:09:43Z",
