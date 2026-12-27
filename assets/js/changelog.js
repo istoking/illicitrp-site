@@ -547,6 +547,10 @@
               } else {
                 payload.entries = mergeEntries(payload.entries, local);
               }
+              if (payload.entries.length && payload.entries[0].date) {
+                var newest = String(payload.entries[0].date);
+                if (newest > String(payload.updatedAt || '')) payload.updatedAt = newest;
+              }
             }
             return payload;
           });
