@@ -9,7 +9,7 @@
     fetch('/status.json', { cache: 'no-store' })
       .then(function(r){ return r.json(); })
       .then(function(cfg){
-        var invite = (cfg && cfg.discord && cfg.discord.invite) ? String(cfg.discord.invite) : 'https://discord.gg/xXru9PEFdg';
+        var invite = (cfg && cfg.discord && cfg.discord.invite) ? String(cfg.discord.invite) : 'https://discord.gg/E9TxPP6sMX';
         var guildId = (cfg && cfg.discord && cfg.discord.guild_id) ? String(cfg.discord.guild_id) : '';
         var channelId = (cfg && cfg.discord && cfg.discord.support_channel_id) ? String(cfg.discord.support_channel_id) : '';
         var href = (guildId && channelId) ? ('https://discord.com/channels/' + guildId + '/' + channelId) : invite;
