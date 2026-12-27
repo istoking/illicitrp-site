@@ -174,17 +174,19 @@
     <ellipse cx="1340" cy="656" rx="860" ry="6"/>
   </g>
 
-  <!-- CLOUDS -->
-  <g fill="#1b0b22" opacity=".7">
-    <ellipse cx="440" cy="200" rx="470" ry="34"/>
-    <ellipse cx="1500" cy="160" rx="380" ry="26"/>
-    <ellipse cx="900" cy="300" rx="300" ry="18"/>
-    <ellipse cx="250" cy="420" rx="360" ry="22"/>
-    <ellipse cx="1660" cy="400" rx="300" ry="18"/>
+  <!-- CLOUDS (soft, cinematic cloud bands) -->
+  <g fill="#24102f" opacity=".5" filter="url(#h-blur-lg)">
+    <ellipse cx="430" cy="190" rx="520" ry="44"/>
+    <ellipse cx="1480" cy="150" rx="440" ry="34"/>
+    <ellipse cx="920" cy="290" rx="360" ry="26"/>
+    <ellipse cx="210" cy="410" rx="420" ry="30"/>
+    <ellipse cx="1680" cy="390" rx="360" ry="26"/>
+    <ellipse cx="1180" cy="430" rx="300" ry="18"/>
   </g>
-  <g fill="#ff8a3c" opacity=".2">
-    <ellipse cx="440" cy="234" rx="430" ry="8"/>
-    <ellipse cx="1660" cy="418" rx="240" ry="6"/>
+  <g fill="#ff8a3c" opacity=".22" filter="url(#h-blur-md)">
+    <ellipse cx="460" cy="230" rx="430" ry="9"/>
+    <ellipse cx="1640" cy="420" rx="250" ry="7"/>
+    <ellipse cx="1080" cy="318" rx="260" ry="6"/>
   </g>
 
   <!-- DISTANT HILLS -->

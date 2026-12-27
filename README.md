@@ -34,6 +34,9 @@ Regenerate the hero poster and looping video from the artwork with:
 python scripts/build_hero_video.py
 ```
 
+### Asset cache busting
+GitHub Pages / Cloudflare cache CSS and JS for several hours. Whenever `style.css` or any script changes, bump the `?v=` query string on those asset links across all HTML pages so visitors pick up the new files immediately.
+
 ## Tech Stack
 - Static HTML/CSS/JS
 - Hosted on **GitHub Pages**

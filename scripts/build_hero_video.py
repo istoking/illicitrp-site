@@ -8,6 +8,7 @@ Outputs:
 """
 from __future__ import annotations
 
+import math
 import subprocess
 import sys
 from pathlib import Path
@@ -23,16 +24,12 @@ OUT_POSTER = ROOT / "assets" / "img" / "hero-poster.jpg"
 
 W, H = 1280, 720
 FPS = 24
-DURATION = 8.4
-XFADE = 0.45
+DURATION = 12.0
 
-# (start, end, crop_start, crop_end) in 1920x1080 working space.
-SHOTS = [
-    (0.0, 2.2, (0, 0, 1920, 1080), (70, 40, 1780, 1042)),
-    (2.2, 4.3, (500, 420, 1640, 1080), (430, 372, 1680, 1075)),
-    (4.3, 6.3, (660, 150, 1860, 825), (600, 20, 1840, 717)),
-    (6.3, 8.4, (110, 62, 1820, 1040), (0, 0, 1920, 1080)),
-]
+# One continuous, seamless camera move: a slow push-in toward the car and
+# sunset, easing back out to the wide shot. No cuts, no crossfades.
+CROP_WIDE = (40, 22, 1880, 1058)
+CROP_CLOSE = (176, 99, 1754, 987)
 
 
 def ease(u: float) -> float:
@@ -71,9 +68,9 @@ def make_overlays():
     vignette = vignette[..., None]
 
     # Readability gradients: darker at the bottom and left (text side).
-    vgrad = np.clip((yy - H * 0.38) / (H * 0.62), 0, 1) ** 1.5
-    hgrad = np.clip(1.0 - xx / (W * 0.62), 0, 1) ** 1.4
-    dark = 1.0 - (0.62 * vgrad + 0.45 * hgrad * (0.35 + 0.65 * vgrad))[..., None]
+    vgrad = np.clip((yy - H * 0.42) / (H * 0.58), 0, 1) ** 1.5
+    hgrad = np.clip(1.0 - xx / (W * 0.56), 0, 1) ** 1.4
+    dark = 1.0 - (0.56 * vgrad + 0.40 * hgrad * (0.30 + 0.70 * vgrad))[..., None]
     return (vignette * dark).astype(np.float32)
 
 
@@ -118,25 +115,19 @@ def main() -> int:
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     total = int(round(DURATION * FPS))
 
-    def frame_for(t: float, idx: int) -> np.ndarray:
-        current = SHOTS[-1]
-        for shot in SHOTS:
-            if shot[0] <= t < shot[1]:
-                current = shot
-                break
-        start, end, box_a, box_b = current
-        u = ease((t - start) / (end - start))
-        box = lerp_box(box_a, box_b, u)
-        frame = crop_frame(src, box, grain, overlay, idx)
+    def progress(t: float) -> float:
+        # Smooth cosine oscillation: velocity is zero at both ends, so the
+        # loop restarts without a visible jump.
+        return 0.5 - 0.5 * math.cos(2.0 * math.pi * (t / DURATION))
 
-        # Crossfade from previous shot for the first XFADE seconds.
-        prev_idx = SHOTS.index(current) - 1
-        if prev_idx >= 0 and t - start < XFADE:
-            _, prev_end, p_a, p_b = SHOTS[prev_idx]
-            p_box = lerp_box(p_a, p_b, 1.0)
-            prev_frame = crop_frame(src, p_box, grain, overlay, idx + 5)
-            f = ease((t - start) / XFADE)
-            frame = (prev_frame.astype(np.float32) * (1 - f) + frame.astype(np.float32) * f).astype(np.uint8)
+    def frame_for(t: float, idx: int) -> np.ndarray:
+        u = progress(t)
+        box = lerp_box(CROP_WIDE, CROP_CLOSE, u)
+        frame = crop_frame(src, box, grain, overlay, idx)
+        # Very light exposure breathing for a filmic feel.
+        gain = 1.0 + 0.018 * math.sin(2.0 * math.pi * (t / DURATION))
+        if abs(gain - 1.0) > 1e-4:
+            frame = np.clip(frame.astype(np.float32) * gain, 0, 255).astype(np.uint8)
         return frame
 
     for i in range(total):
@@ -148,8 +139,8 @@ def main() -> int:
         print("ffmpeg failed", file=sys.stderr)
         return code
 
-    # Export a clean poster frame from the opening shot.
-    poster = crop_frame(src, lerp_box(*SHOTS[0][2:], 0.35), grain, overlay, 0)
+    # Poster matches the video's opening frame so there is no jump on load.
+    poster = crop_frame(src, CROP_WIDE, grain, overlay, 0)
     Image.fromarray(poster).save(OUT_POSTER, quality=86, optimize=True, progressive=True)
     print(f"Wrote {OUT_VIDEO.relative_to(ROOT)} ({OUT_VIDEO.stat().st_size // 1024} KB)")
     print(f"Wrote {OUT_POSTER.relative_to(ROOT)}")
