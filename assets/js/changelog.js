@@ -121,6 +121,30 @@
       });
     }
 
+    function entryKey(it) {
+      return String((it && it.date) || '') + '|' + String((it && it.title) || '').trim().toLowerCase();
+    }
+
+    // Combine live API entries with bundled entries, preferring API content
+    // for duplicates, then newest first. Keeps new local notes visible even
+    // if the deployed worker has not been updated yet.
+    function mergeEntries(apiList, localList) {
+      var seen = {};
+      var out = [];
+      function add(list) {
+        (list || []).forEach(function (it) {
+          if (!it) return;
+          var k = entryKey(it);
+          if (seen[k]) return;
+          seen[k] = true;
+          out.push(it);
+        });
+      }
+      add(apiList);
+      add(localList);
+      return sortByDateDesc(out);
+    }
+
     function localPayload() {
       return loadLocalEntries().then(function (all) {
         var items = sortByDateDesc(all);
@@ -308,29 +332,35 @@
 
       archiveListEl.innerHTML = '<div class="doc-sub">Loading…</div>';
 
-      if (localMode || !workerBase) {
-        renderLocalMonth(month);
-        return;
-      }
+      var localPromise = loadLocalEntries().catch(function () { return []; }).then(function (all) {
+        return all.filter(function (e) { return String(e.date || '').slice(0, 7) === month; });
+      });
 
-      fetch(workerBase.replace(/\/+$/, '') + '/changelog/archive?month=' + encodeURIComponent(month), { cache: 'no-store' })
-        .then(function (r) { return r.json(); })
-        .then(function (payload) {
-          if (!payload || !payload.ok) throw new Error((payload && payload.error) || 'Archive fetch failed');
-          var items = Array.isArray(payload.entries) ? payload.entries : [];
-          items.sort(function (a, b) { return String(b.date || '').localeCompare(String(a.date || '')); });
+      if (localMode || !workerBase) {
+        localPromise.then(function (items) {
           archiveListEl.innerHTML = items.length
             ? items.map(function (it) { return renderEntryCard(it); }).join('')
             : '<div class="doc-sub">No entries for this month.</div>';
           bindInlineFilterClicks(archiveListEl);
-        })
-        .catch(function (e) {
-          if (localMode || !workerBase) {
-            renderLocalMonth(month);
-          } else {
-            archiveListEl.innerHTML = '<div class="doc-sub">Archive unavailable: ' + esc(String(e && e.message || e)) + '</div>';
-          }
         });
+        return;
+      }
+
+      var apiPromise = fetch(workerBase.replace(/\/+$/, '') + '/changelog/archive?month=' + encodeURIComponent(month), { cache: 'no-store' })
+        .then(function (r) { return r.json(); })
+        .then(function (payload) {
+          if (!payload || !payload.ok) throw new Error((payload && payload.error) || 'Archive fetch failed');
+          return Array.isArray(payload.entries) ? payload.entries : [];
+        })
+        .catch(function () { return []; });
+
+      Promise.all([apiPromise, localPromise]).then(function (res) {
+        var items = mergeEntries(res[0], res[1]);
+        archiveListEl.innerHTML = items.length
+          ? items.map(function (it) { return renderEntryCard(it); }).join('')
+          : '<div class="doc-sub">No entries for this month.</div>';
+        bindInlineFilterClicks(archiveListEl);
+      });
     }
 
     function renderLocalSearch(query) {
@@ -440,35 +470,56 @@
                   throw new Error('Archive index unavailable');
                 }
 
-                // Choose month from URL (?month=YYYY-MM) or default to newest month.
-                var params = new URLSearchParams(location.search || '');
-                var month = params.get('month');
-                if (!month || !/^\d{4}-\d{2}$/.test(month)) month = String(idx.months[0].month || '');
+                return loadLocalEntries().catch(function () { return []; }).then(function (local) {
+                  // Add bundled months the deployed API index does not know yet.
+                  var known = {};
+                  idx.months.forEach(function (m) { known[String(m.month || '')] = true; });
+                  var extra = {};
+                  local.forEach(function (e) {
+                    var mm = String(e.date || '').slice(0, 7);
+                    if (/^\d{4}-\d{2}$/.test(mm) && !known[mm]) extra[mm] = (extra[mm] || 0) + 1;
+                  });
+                  Object.keys(extra).forEach(function (mm) { idx.months.push({ month: mm, count: extra[mm] }); });
+                  idx.months.sort(function (a, b) { return String(b.month || '').localeCompare(String(a.month || '')); });
 
-                if (!month || !/^\d{4}-\d{2}$/.test(month)) {
-                  throw new Error('Archive month unavailable');
-                }
+                  // Choose month from URL (?month=YYYY-MM) or default to newest month.
+                  var params = new URLSearchParams(location.search || '');
+                  var month = params.get('month');
+                  if (!month || !/^\d{4}-\d{2}$/.test(month)) month = String(idx.months[0].month || '');
 
-                // Update selector if present
-                if (archiveMonthSel) {
-                  archiveMonthSel.innerHTML = idx.months.map(function (m) {
-                    var mm = String(m.month || '');
-                    var c = Number(m.count || 0);
-                    var sel = (mm === month) ? ' selected' : '';
-                    return '<option value="' + esc(mm) + '"' + sel + '>' + esc(mm) + ' (' + c + ')</option>';
-                  }).join('');
-                }
-
-                // Persist month in URL for shareability
-                try {
-                  if (params.get('month') !== month) {
-                    params.set('month', month);
-                    var next = location.pathname + '?' + params.toString();
-                    history.replaceState(null, '', next);
+                  if (!month || !/^\d{4}-\d{2}$/.test(month)) {
+                    throw new Error('Archive month unavailable');
                   }
-                } catch (e) {}
 
-                return fetch(workerBase + '/changelog/archive?month=' + encodeURIComponent(month), { cache: 'no-store' });
+                  // Update selector if present
+                  if (archiveMonthSel) {
+                    archiveMonthSel.innerHTML = idx.months.map(function (m) {
+                      var mm = String(m.month || '');
+                      var c = Number(m.count || 0);
+                      var sel = (mm === month) ? ' selected' : '';
+                      return '<option value="' + esc(mm) + '"' + sel + '>' + esc(mm) + ' (' + c + ')</option>';
+                    }).join('');
+                  }
+
+                  // Persist month in URL for shareability
+                  try {
+                    if (params.get('month') !== month) {
+                      params.set('month', month);
+                      var next = location.pathname + '?' + params.toString();
+                      history.replaceState(null, '', next);
+                    }
+                  } catch (e) {}
+
+                  return fetch(workerBase + '/changelog/archive?month=' + encodeURIComponent(month), { cache: 'no-store' })
+                    .then(function (res) { return res.json().catch(function () { return { ok: false }; }); })
+                    .then(function (payload) {
+                      if (!payload || !payload.ok) {
+                        payload = { ok: true, entries: [], updatedAt: lastUpdated, archive: { enabled: false } };
+                      }
+                      payload.month = payload.month || month;
+                      return payload;
+                    });
+                });
               });
           }
 
@@ -484,6 +535,21 @@
           // bundled data.json so the changelog and archive always render.
           localMode = true;
           return localPayload();
+        })
+        .then(function (payload) {
+          if (!payload || !payload.ok) return payload;
+          return loadLocalEntries().catch(function () { return []; }).then(function (local) {
+            if (local.length) {
+              if (isArchivePage) {
+                var m = payload.month || (archiveMonthSel && archiveMonthSel.value) || '';
+                var monthLocal = local.filter(function (e) { return String(e.date || '').slice(0, 7) === m; });
+                payload.entries = mergeEntries(payload.entries, monthLocal);
+              } else {
+                payload.entries = mergeEntries(payload.entries, local);
+              }
+            }
+            return payload;
+          });
         })
         .then(function (payload) {
           if (!payload || !payload.ok) throw new Error((payload && payload.error) || 'Changelog fetch failed');

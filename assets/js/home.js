@@ -98,8 +98,30 @@
       });
   }
 
+  function entryKey(it){
+    return String((it && it.date) || '') + '|' + String((it && it.title) || '').trim().toLowerCase();
+  }
+
+  function mergeEntries(apiList, localList){
+    var seen = {}, out = [];
+    function add(list){
+      (list || []).forEach(function(it){
+        if(!it) return;
+        var k = entryKey(it);
+        if(seen[k]) return;
+        seen[k] = true;
+        out.push(it);
+      });
+    }
+    add(apiList);
+    add(localList);
+    return out.sort(function(a, b){
+      return String(b.date || '').localeCompare(String(a.date || ''));
+    });
+  }
+
   function loadUpdates(){
-    fetch('/status.json', { cache: 'no-store' })
+    var apiPromise = fetch('/status.json', { cache: 'no-store' })
       .then(function(r){ return r.json(); })
       .then(function(cfg){
         var base = cfg.worker && cfg.worker.base ? String(cfg.worker.base).replace(/\/+$/, '') : '';
@@ -107,23 +129,23 @@
         return fetch(base + '/changelog', { cache: 'no-store' })
           .then(function(r){ if(!r.ok) throw new Error('bad worker response'); return r.json(); })
           .then(function(payload){
-            if(!payload || !payload.ok || !Array.isArray(payload.entries) || !payload.entries.length){
-              throw new Error('empty worker response');
-            }
+            if(!payload || !payload.ok || !Array.isArray(payload.entries)) return [];
             return payload.entries;
           });
       })
-      .catch(function(){
-        return fetch('/changelog/data.json', { cache: 'no-store' })
-          .then(function(r){ return r.json(); })
-          .then(function(list){ return Array.isArray(list) ? list : []; });
-      })
-      .then(function(entries){
+      .catch(function(){ return []; });
+
+    var localPromise = fetch('/changelog/data.json', { cache: 'no-store' })
+      .then(function(r){ return r.ok ? r.json() : []; })
+      .then(function(list){ return Array.isArray(list) ? list : []; })
+      .catch(function(){ return []; });
+
+    Promise.all([apiPromise, localPromise])
+      .then(function(res){
+        var entries = mergeEntries(res[0], res[1]);
+        if(!entries.length) return;
         renderUpdates(entries);
-        var sorted = entries.slice().sort(function(a, b){
-          return String(b.date || '').localeCompare(String(a.date || ''));
-        });
-        updateLatestPatchLink(sorted[0]);
+        updateLatestPatchLink(entries[0]);
       })
       .catch(function(){ /* server-rendered fallback stays in place */ });
   }
