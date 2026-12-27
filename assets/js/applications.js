@@ -87,8 +87,11 @@
   }
 
   async function submit(endpoint, payload, msgEl){
+    if(msgEl.dataset.busy) return;
+    msgEl.dataset.busy='1';
     var base = await loadWorkerBase();
     if(!base){
+      delete msgEl.dataset.busy;
       showMsg(msgEl, false, 'Submit failed', 'Worker base is not configured (status.json missing worker.base).');
       return;
     }
@@ -102,13 +105,29 @@
       });
       var j = null;
       try{ j = await r.json(); }catch(_){}
-      if(r.ok && (!j || j.ok === true || j.success === true)){
+      if(r.ok && j && j.ok && /^[a-f0-9]{32}$/.test(j.code)){
+        showMsg(msgEl,true,'One last step: verify in Discord',
+          'Use /verify-application in the Illicit Roleplay server and paste this private code into the code option within 24 hours. Allow a minute for the bot to receive your application. Never post the code in chat or share it with staff.');
+        var field=document.createElement('input');
+        field.readOnly=true;
+        field.value=j.code;
+        field.setAttribute('aria-label','Private application code');
+        field.style.width='100%';
+        field.onclick=function(){field.select();};
+        msgEl.querySelector('.result').appendChild(field);
+        field.focus();
+        field.select();
+        msgEl.scrollIntoView({block:'center'});
+        msgEl.dataset.complete='1';
+      }else if(r.ok && j && (j.ok === true || j.success === true)){
         showMsg(msgEl, true, 'Submitted', 'Application sent. Staff will review and contact you via Discord if needed.');
       }else{
         showMsg(msgEl, false, 'Submit failed', (j && j.error) ? String(j.error) : 'Request failed. Please try again later.');
       }
     }catch(e){
       showMsg(msgEl, false, 'Submit failed', 'Network error. Please try again later.');
+    }finally{
+      if(!msgEl.dataset.complete) delete msgEl.dataset.busy;
     }
   }
 
