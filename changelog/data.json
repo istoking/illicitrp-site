@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-28",
+    "type": "Website",
+    "title": "Cinematic redesign, full-site search and expanded SOPs",
+    "details": [
+      "New NIGHT SHIFT visual identity with original hero artwork, looping hero video and role artwork.",
+      "Dedicated search page at /search/ indexing 246 sections across SOPs, docs, handbook, applications, updates and resources.",
+      "Expanded SOP library with rule tiers (Must / Should / May), crime tiers, escalation ladder, LEO and EMS procedures and staff discipline standards.",
+      "Rewritten documentation, reporting handbook and printable downloads pages with mobile-friendly tables.",
+      "Removed the web queue and launcher shortcut; applications and Discord tickets are now the single join path.",
+      "Changelog and archive now fall back to bundled data when the API is unreachable."
+    ]
+  },
+  {
     "date": "2026-02-13",
     "type": "Website",
     "title": "Applications portal added",

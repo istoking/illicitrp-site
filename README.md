@@ -12,12 +12,27 @@ This repo contains the static site used for:
 - Official: https://illicitrp.com
 
 ## Features
-- **Responsive UI** (desktop + mobile)
-- **Changelog** with category filtering
-- **Global search** (Ctrl+K) across site content
+- **Responsive, cinematic UI** (desktop + mobile) with reduced-motion and print styles
+- **Changelog** with category filtering and a bundled offline fallback (`changelog/data.json`)
+- **Full-site search** at [`/search/`](https://illicitrp.com/search/) across SOPs, documentation, handbook, applications, updates, resources and home sections, with category filters and deep links to the exact heading
+- **Documentation library**: SOPs (`/sops/`), docs (`/docs/`), reporting handbook (`/handbook/`) and printable downloads (`/downloads/`)
 - **Applications generator**
   - Creates a clean submission for users to paste into Discord support tickets
   - Optional admin logging via a Cloudflare Worker (server-side)
+
+### Search index
+The search index (`search_index.json` and `docs/_search.json`) is generated from the site HTML. Rebuild it after editing page content or headings:
+
+```bash
+node scripts/build-search-index.mjs
+```
+
+### Hero artwork and video
+Regenerate the hero poster and looping video from the artwork with:
+
+```bash
+python scripts/build_hero_video.py
+```
 
 ## Tech Stack
 - Static HTML/CSS/JS

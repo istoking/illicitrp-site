@@ -105,6 +105,63 @@
     var workerBase = '';
     var lastUpdated = null;
     var isArchivePage = (location.pathname.indexOf('/changelog/archive') === 0);
+    var localMode = false;
+    var localEntries = null;
+
+    function loadLocalEntries() {
+      if (localEntries) return Promise.resolve(localEntries);
+      return fetch('/changelog/data.json', { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then(function (data) { localEntries = Array.isArray(data) ? data : []; return localEntries; });
+    }
+
+    function sortByDateDesc(list) {
+      return (list || []).slice().sort(function (a, b) {
+        return String(b.date || '').localeCompare(String(a.date || ''));
+      });
+    }
+
+    function localPayload() {
+      return loadLocalEntries().then(function (all) {
+        var items = sortByDateDesc(all);
+        var updated = items.length ? items[0].date : null;
+        if (isArchivePage) {
+          var months = {};
+          items.forEach(function (e) {
+            var m = String(e.date || '').slice(0, 7);
+            if (/^\d{4}-\d{2}$/.test(m)) {
+              if (!months[m]) months[m] = [];
+              months[m].push(e);
+            }
+          });
+          var keys = Object.keys(months).sort().reverse();
+          var params = new URLSearchParams(location.search || '');
+          var month = params.get('month');
+          if (!month || !months[month]) month = keys[0] || '';
+          if (archiveMonthSel) {
+            archiveMonthSel.innerHTML = keys.map(function (m) {
+              var sel = (m === month) ? ' selected' : '';
+              return '<option value="' + esc(m) + '"' + sel + '>' + esc(m) + ' (' + months[m].length + ')</option>';
+            }).join('');
+          }
+          if (archiveLoadBtn) archiveLoadBtn.disabled = !keys.length;
+          return { ok: true, entries: months[month] || [], month: month, updatedAt: updated, archive: { enabled: false }, local: true };
+        }
+        return { ok: true, entries: items, updatedAt: updated, archive: { enabled: false }, local: true };
+      });
+    }
+
+    function renderLocalMonth(month) {
+      loadLocalEntries().then(function (all) {
+        var items = sortByDateDesc(all.filter(function (e) { return String(e.date || '').slice(0, 7) === month; }));
+        archiveListEl.innerHTML = items.length
+          ? items.map(function (it) { return renderEntryCard(it); }).join('')
+          : '<div class="doc-sub">No entries for this month.</div>';
+        bindInlineFilterClicks(archiveListEl);
+      }).catch(function (e) {
+        archiveListEl.innerHTML = '<div class="doc-sub">Archive unavailable: ' + esc(String(e && e.message || e)) + '</div>';
+      });
+    }
 
     function setMeta(text) {
       if (!metaEl) return;
@@ -251,6 +308,11 @@
 
       archiveListEl.innerHTML = '<div class="doc-sub">Loading…</div>';
 
+      if (localMode || !workerBase) {
+        renderLocalMonth(month);
+        return;
+      }
+
       fetch(workerBase.replace(/\/+$/, '') + '/changelog/archive?month=' + encodeURIComponent(month), { cache: 'no-store' })
         .then(function (r) { return r.json(); })
         .then(function (payload) {
@@ -263,8 +325,35 @@
           bindInlineFilterClicks(archiveListEl);
         })
         .catch(function (e) {
-          archiveListEl.innerHTML = '<div class="doc-sub">Archive unavailable: ' + esc(String(e && e.message || e)) + '</div>';
+          if (localMode || !workerBase) {
+            renderLocalMonth(month);
+          } else {
+            archiveListEl.innerHTML = '<div class="doc-sub">Archive unavailable: ' + esc(String(e && e.message || e)) + '</div>';
+          }
         });
+    }
+
+    function renderLocalSearch(query) {
+      var q = String(query || '').toLowerCase().trim();
+      var tokens = q.split(/\s+/).filter(Boolean);
+      loadLocalEntries().then(function (all) {
+        var items = sortByDateDesc(all).filter(function (it) {
+          var hay = [it.title, it.type, (it.tags || []).join(' '), (it.details || []).join(' '), it.date].join(' ').toLowerCase();
+          return tokens.every(function (t) { return hay.indexOf(t) !== -1; });
+        });
+        setSearchMeta(
+          '<span class="doc-pill">Matches: ' + esc(String(items.length)) + '</span> ' +
+          '<span class="doc-pill">Showing: ' + esc(String(items.length)) + '</span>' +
+          ' <span class="doc-pill">Local archive</span>'
+        );
+        searchResultsEl.innerHTML = items.length
+          ? items.map(function (it) { return renderEntryCard(it); }).join('')
+          : '<div class="doc-card"><div class="doc-title">No matches</div><div class="doc-sub" style="margin-top:6px">Try a different keyword.</div></div>';
+        bindInlineFilterClicks(searchResultsEl);
+      }).catch(function (e) {
+        setSearchMeta('<span class="doc-pill">Search unavailable</span>');
+        searchResultsEl.innerHTML = '<div class="doc-card"><div class="doc-title">Search unavailable</div><div class="doc-sub" style="margin-top:6px">' + esc(String(e && e.message || e)) + '</div></div>';
+      });
     }
 
     var searchTimer = null;
@@ -277,11 +366,10 @@
         if (searchResultsEl) searchResultsEl.innerHTML = '';
         return;
       }
-      if (!workerBase) return;
-
       showSearch(true);
       setSearchMeta('Searching…');
       if (searchResultsEl) searchResultsEl.innerHTML = '';
+      if (!workerBase) { renderLocalSearch(q); return; }
 
       var month = '';
       if (archiveMonthSel && /^\d{4}-\d{2}$/.test(archiveMonthSel.value || '')) {
@@ -305,9 +393,8 @@
             : '<div class="doc-card"><div class="doc-title">No matches</div><div class="doc-sub" style="margin-top:6px">Try a different keyword.</div></div>';
           bindInlineFilterClicks(searchResultsEl);
         })
-        .catch(function (e) {
-          setSearchMeta('<span class="doc-pill">Search unavailable</span>');
-          searchResultsEl.innerHTML = '<div class="doc-card"><div class="doc-title">Search unavailable</div><div class="doc-sub" style="margin-top:6px">' + esc(String(e && e.message || e)) + '</div></div>';
+        .catch(function () {
+          renderLocalSearch(q);
         });
     }
 
@@ -388,7 +475,16 @@
           // Main changelog page: latest 10
           return fetch(workerBase + '/changelog', { cache: 'no-store' });
         })
-        .then(function (r) { return r.json(); })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .catch(function () {
+          // API unreachable (offline, CORS on preview hosts) — fall back to the
+          // bundled data.json so the changelog and archive always render.
+          localMode = true;
+          return localPayload();
+        })
         .then(function (payload) {
           if (!payload || !payload.ok) throw new Error((payload && payload.error) || 'Changelog fetch failed');
 

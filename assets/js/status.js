@@ -40,6 +40,33 @@
       // If missing, keep defaults
     }
 
+    // Local status.json is written by operations. If no live source is reachable
+    // (offline preview, API outage), surface it honestly instead of waiting forever.
+    function applyBaseFallback(){
+      if(!base) return;
+      if(base.status === 'offline'){
+        setPill('fivem', 'bad', 'Offline');
+        if(fivemMeta) fivemMeta.textContent = base.message || 'The server is currently offline.';
+      } else if(base.status === 'maintenance'){
+        setPill('fivem', 'warn', 'Maintenance');
+        if(fivemMeta) fivemMeta.textContent = base.message || 'The server is under maintenance.';
+      } else if(base.status === 'live'){
+        setPill('fivem', 'ok', 'Online');
+        if(base.players !== null && base.players !== undefined){
+          renderLine(null, base.players, base.max_players);
+        } else if(fivemMeta){
+          fivemMeta.textContent = base.message || 'The server is currently live.';
+        }
+      } else if(base.players !== null && base.players !== undefined){
+        setPill('fivem', 'warn', 'Unknown');
+        renderLine(null, base.players, base.max_players);
+      } else {
+        setPill('fivem', 'warn', 'Unknown');
+        if(fivemMeta) fivemMeta.textContent = base.message || 'Live status is temporarily unavailable.';
+      }
+      window.__irpStatusUpdatedAt = base.last_updated || base.last_updated_utc || new Date().toISOString();
+    }
+
     // 2) Try to query live FiveM status if configured in status.json
     // Supported config:
     //  - fivem: { cfx_join: "xxxxxx" }
@@ -148,23 +175,17 @@
           return;
         }
       }catch(e){
-        setPill('fivem', 'bad', 'Offline');
-        window.__irpStatusUpdatedAt = new Date().toISOString();
-        renderLine(null, null, null);
+        // Direct status source unreachable (CORS on preview hosts, API outage).
+        // Use the published status from status.json instead of falsely reporting Offline.
+        setPill('discord', 'warn', 'Unknown');
+        if(discordMeta) discordMeta.textContent = 'Live counts unavailable.';
+        applyBaseFallback();
         return;
       }
     }
 
     // Fallback: use values from status.json if present
-    if(base){
-      if(base.status && typeof base.status === 'string'){
-        // overall status isn't used for the pills except a basic hint
-      }
-      if(base.players !== null && base.players !== undefined){
-        setPill('fivem', 'warn', 'Unknown');
-        renderLine(null, base.players, base.max_players);
-      }
-    }
+    applyBaseFallback();
   }
 
   document.addEventListener('DOMContentLoaded', load);

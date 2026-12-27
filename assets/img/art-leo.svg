@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Stylised night emergency response with police lights">
+  <defs>
+    <linearGradient id="l-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset=".55" stop-color="#101b38"/>
+      <stop offset="1" stop-color="#2a1a38"/>
+    </linearGradient>
+    <linearGradient id="l-road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1020"/>
+      <stop offset="1" stop-color="#04050a"/>
+    </linearGradient>
+    <linearGradient id="l-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3aa0ff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#3aa0ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="l-red" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff3131" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ff3131" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="l-glowb" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#4fb0ff" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#4fb0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="l-glowr" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff3131" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#ff3131" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="l-car" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9edf5"/>
+      <stop offset=".5" stop-color="#9aa4b6"/>
+      <stop offset="1" stop-color="#3a4152"/>
+    </linearGradient>
+    <pattern id="l-win" width="14" height="20" patternUnits="userSpaceOnUse">
+      <rect x="3" y="5" width="6" height="8" fill="#9fd0ff" opacity=".45"/>
+    </pattern>
+    <filter id="l-blur"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="l-soft"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#l-sky)"/>
+
+  <!-- skyline -->
+  <g fill="#0a1020">
+    <rect x="0" y="290" width="70" height="190"/>
+    <rect x="82" y="230" width="54" height="250"/>
+    <rect x="150" y="300" width="84" height="180"/>
+    <rect x="252" y="200" width="62" height="280"/>
+    <rect x="328" y="270" width="70" height="210"/>
+    <rect x="520" y="250" width="58" height="230"/>
+    <rect x="590" y="180" width="76" height="300"/>
+    <rect x="680" y="270" width="70" height="210"/>
+    <rect x="752" y="220" width="48" height="260"/>
+  </g>
+  <g>
+    <rect x="82" y="230" width="54" height="250" fill="url(#l-win)"/>
+    <rect x="252" y="200" width="62" height="280" fill="url(#l-win)"/>
+    <rect x="590" y="180" width="76" height="300" fill="url(#l-win)"/>
+    <rect x="752" y="220" width="48" height="260" fill="url(#l-win)"/>
+  </g>
+
+  <!-- road -->
+  <rect x="0" y="466" width="800" height="134" fill="url(#l-road)"/>
+  <polygon points="360,466 440,466 700,600 100,600" fill="#131a2c" opacity=".7"/>
+  <g stroke="#f4efe6" stroke-opacity=".45" stroke-width="4">
+    <line x1="400" y1="482" x2="400" y2="506"/>
+    <line x1="400" y1="530" x2="400" y2="566"/>
+    <line x1="400" y1="592" x2="400" y2="640"/>
+  </g>
+  <line x1="0" y1="466" x2="800" y2="466" stroke="#f4efe6" stroke-opacity=".14"/>
+
+  <!-- siren light beams -->
+  <polygon points="378,398 0,300 0,468 378,432" fill="url(#l-blue)" opacity=".55"/>
+  <polygon points="422,398 800,300 800,468 422,432" fill="url(#l-red)" opacity=".55"/>
+  <circle cx="380" cy="410" r="170" fill="url(#l-glowb)" opacity=".6"/>
+  <circle cx="420" cy="410" r="170" fill="url(#l-glowr)" opacity=".6"/>
+
+  <!-- wet road reflections -->
+  <ellipse cx="360" cy="530" rx="180" ry="16" fill="#3aa0ff" opacity=".22" filter="url(#l-blur)"/>
+  <ellipse cx="470" cy="540" rx="180" ry="16" fill="#ff3131" opacity=".22" filter="url(#l-blur)"/>
+
+  <!-- background cruiser silhouette -->
+  <g opacity=".55">
+    <path d="M86 466 L92 438 C100 430 128 426 160 424 L186 396 C204 386 258 384 290 392 L322 420 C350 424 372 432 376 446 L376 466 Z" fill="#0a0e18"/>
+    <rect x="190" y="384" width="44" height="7" rx="3" fill="#3aa0ff"/>
+    <rect x="236" y="384" width="44" height="7" rx="3" fill="#ff3131"/>
+    <circle cx="150" cy="466" r="16" fill="#05070d"/>
+    <circle cx="320" cy="466" r="16" fill="#05070d"/>
+  </g>
+
+  <!-- main patrol car -->
+  <g>
+    <ellipse cx="398" cy="502" rx="200" ry="20" fill="#000" opacity=".65" filter="url(#l-blur)"/>
+    <!-- body -->
+    <path d="M204 488 L212 446 C218 432 250 426 286 422 L326 378 C350 358 420 354 470 366 L520 400 C560 406 592 416 602 438 L604 486 Z" fill="url(#l-car)"/>
+    <!-- dark lower side -->
+    <path d="M210 462 L600 458 L604 486 L204 488 Z" fill="#111726" opacity=".92"/>
+    <path d="M232 448 C300 440 480 440 588 450" stroke="#3aa0ff" stroke-opacity=".45" stroke-width="2" fill="none"/>
+    <!-- windows -->
+    <path d="M342 384 C366 368 414 364 448 370 L454 404 L336 408 Z" fill="#0b1220"/>
+    <path d="M466 372 L506 398 L466 404 Z" fill="#0b1220"/>
+    <path d="M342 384 C366 368 414 364 448 370 L450 380 L350 392 Z" fill="#9fd0ff" opacity=".25"/>
+    <!-- light bar -->
+    <rect x="360" y="360" width="78" height="14" rx="6" fill="#0a0d16" stroke="#f4efe6" stroke-opacity=".2"/>
+    <rect x="364" y="346" width="34" height="14" rx="5" fill="#4fb0ff"/>
+    <rect x="400" y="346" width="34" height="14" rx="5" fill="#ff3131"/>
+    <rect x="356" y="340" width="50" height="26" rx="10" fill="#4fb0ff" opacity=".4" filter="url(#l-soft)"/>
+    <rect x="398" y="340" width="50" height="26" rx="10" fill="#ff3131" opacity=".4" filter="url(#l-soft)"/>
+    <!-- wheels -->
+    <circle cx="286" cy="486" r="34" fill="#05070c"/>
+    <circle cx="286" cy="486" r="20" fill="#1c2333" stroke="#f4efe6" stroke-opacity=".25"/>
+    <circle cx="286" cy="486" r="7" fill="#aab4c6"/>
+    <circle cx="520" cy="484" r="34" fill="#05070c"/>
+    <circle cx="520" cy="484" r="20" fill="#1c2333" stroke="#f4efe6" stroke-opacity=".25"/>
+    <circle cx="520" cy="484" r="7" fill="#aab4c6"/>
+    <!-- headlights -->
+    <rect x="592" y="438" width="20" height="10" rx="4" fill="#fff3cf"/>
+    <polygon points="600,440 800,410 800,494 600,466" fill="#fff3cf" opacity=".1"/>
+    <!-- markings -->
+    <rect x="260" y="468" width="110" height="10" fill="#3aa0ff" opacity=".5"/>
+    <g fill="#0b1220" opacity=".7">
+      <rect x="238" y="434" width="42" height="8" rx="3"/>
+    </g>
+  </g>
+
+  <!-- foreground tape -->
+  <g>
+    <path d="M0 556 L800 518" stroke="#ffd23f" stroke-width="10" opacity=".92"/>
+    <path d="M0 556 L800 518" stroke="#0a0a0a" stroke-width="10" stroke-dasharray="26 26" opacity=".85"/>
+  </g>
+
+  <rect width="800" height="600" fill="#000" opacity=".18" style="mix-blend-mode:multiply" filter="url(#l-blur)"/>
+</svg>

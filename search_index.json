@@ -1,56 +1,1970 @@
 [
   {
-    "title": "Home",
-    "url": "/",
-    "snippet": "Illicit Roleplay (IRP) Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules an",
-    "category": "Home"
-  },
-  {
-    "title": "Docs",
-    "url": "/docs/",
-    "snippet": "IRP Documentation Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules and rep",
-    "category": "Docs"
-  },
-  {
-    "title": "Handbook",
-    "url": "/handbook/",
-    "snippet": "IRP Reporting Handbook Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules an",
-    "category": "Handbook"
+    "title": "Announcements",
+    "url": "/announcements/",
+    "snippet": "Home / Announcements Announcements Official IRP updates, operations notes, and change highlights. Tip: For help, use Discord support. For changes, check Changelog. Open Discord Support Changelog",
+    "category": "Updates",
+    "page": "Announcements",
+    "section": false
   },
   {
     "title": "Applications",
     "url": "/applications/",
-    "snippet": "Applications Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules and reportin",
-    "category": "Applications"
+    "snippet": "Home / Applications Applications IRP uses structured applications to maintain serious roleplay standards. Applications are designed to evaluate mindset, maturity, and roleplay decision-making. How it works: Complete the form and submit…",
+    "category": "Applications",
+    "page": "Applications",
+    "section": false
   },
   {
-    "title": "Downloads",
-    "url": "/downloads/",
-    "snippet": "IRP Downloads Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules and reporti",
-    "category": "Downloads"
+    "title": "What we look for",
+    "url": "/applications/#what-we-look-for",
+    "snippet": "Scene integrity You stay in character, respect outcomes, and use tickets after scenes. Maturity You communicate calmly, avoid drama escalation, and accept staff decisions. Roleplay depth You build character goals and relationships instead…",
+    "category": "Applications",
+    "page": "Applications",
+    "section": "Section"
   },
   {
-    "title": "SOP Library",
-    "url": "/sops/",
-    "snippet": "IRP SOPs Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules and reporting Ch",
-    "category": "SOPs"
+    "title": "Submission",
+    "url": "/applications/#submission",
+    "snippet": "After submitting, you will receive an on-page confirmation. If you need help, use Discord (help).",
+    "category": "Applications",
+    "page": "Applications",
+    "section": "Section"
+  },
+  {
+    "title": "Join IRP",
+    "url": "/applications/join.html",
+    "snippet": "Home / Applications / Join Join IRP Updated: Applications now submit directly through the website (no copy/paste). Open the new form Back",
+    "category": "Applications",
+    "page": "Join IRP",
+    "section": false
+  },
+  {
+    "title": "Server Whitelist Application",
+    "url": "/applications/server-whitelist.html",
+    "snippet": "Home / Applications / Server Server Whitelist Application IRP is roleplay before gunplay . Escalation should be earned, and even in gunfights there should be believable off-ramps where people can survive. Privacy note: This application…",
+    "category": "Applications",
+    "page": "Server Whitelist Application",
+    "section": false
+  },
+  {
+    "title": "Mindset (compact, high-signal)",
+    "url": "/applications/server-whitelist.html#mindset-compact-high-signal",
+    "snippet": "What are you here for? Select Long-form character stories Community & relationships Business/civilian life Crime arcs (slow-burn) Mixed / exploring How do you handle losing? Select I accept outcomes and build story from it I’m competitive…",
+    "category": "Applications",
+    "page": "Server Whitelist Application",
+    "section": "Section"
+  },
+  {
+    "title": "Escalation & gunplay philosophy",
+    "url": "/applications/server-whitelist.html#escalation-gunplay-philosophy",
+    "snippet": "Gunplay should be… Select The final resort, after RP options are exhausted Rare, but acceptable if the story supports it Sometimes necessary, but I prefer non-lethal outcomes After gunplay, survivability should… Select Usually be possible…",
+    "category": "Applications",
+    "page": "Server Whitelist Application",
+    "section": "Section"
+  },
+  {
+    "title": "Scenario judgement (short answers)",
+    "url": "/applications/server-whitelist.html#scenario-judgement-short-answers",
+    "snippet": "1) Someone baits you into an argument mid-scene. What do you do? 2) You lose badly (robbed/arrested). What does a “good loss” look like after? 3) You think someone broke a rule, but you’re not sure. What’s your move?",
+    "category": "Applications",
+    "page": "Server Whitelist Application",
+    "section": "Section"
+  },
+  {
+    "title": "Character intent (brief)",
+    "url": "/applications/server-whitelist.html#character-intent-brief",
+    "snippet": "Preferred lane Select Civilian / business Crime (slow-burn) LEO/EMS later (if approved) Mixed Comfort with consequences Select I like consequences and continuity Some consequences, not too heavy I’m still learning consequence RP Character…",
+    "category": "Applications",
+    "page": "Server Whitelist Application",
+    "section": "Section"
+  },
+  {
+    "title": "Staff Application",
+    "url": "/applications/staff.html",
+    "snippet": "Home / Applications / Staff Staff Application Staffing is a service role. We look for calm communication, fairness, discretion, and consistent standards. Discord (required) Availability (weekly) Select 2–5 hours 6–10 hours 11–20 hours 20+…",
+    "category": "Applications",
+    "page": "Staff Application",
+    "section": false
+  },
+  {
+    "title": "Scenarios (short answers)",
+    "url": "/applications/staff.html#scenarios-short-answers",
+    "snippet": "1) A player is rude in a ticket. What do you do? 2) You suspect a rule break but evidence is unclear. What do you do? 3) You made a bad call publicly. What’s your next move? Submit Application Back",
+    "category": "Applications",
+    "page": "Staff Application",
+    "section": "Section"
+  },
+  {
+    "title": "Whitelisted Jobs",
+    "url": "/applications/whitelist.html",
+    "snippet": "Home / Applications / Whitelist Whitelisted Jobs Updated: Job applications now submit directly through the website (no copy/paste). Open the new form Back",
+    "category": "Applications",
+    "page": "Whitelisted Jobs",
+    "section": false
+  },
+  {
+    "title": "Whitelisted Job Application",
+    "url": "/applications/whitelisted-job.html",
+    "snippet": "Home / Applications / Job Whitelisted Job Application Whitelisted roles require calm judgment, consistency, and the ability to create RP for others — not just “win”. Discord (required) Role Select Police EMS Mechanic Legal Government…",
+    "category": "Applications",
+    "page": "Whitelisted Job Application",
+    "section": false
+  },
+  {
+    "title": "Scenario judgement",
+    "url": "/applications/whitelisted-job.html#scenario-judgement",
+    "snippet": "1) A player is angry and trying to rush/skip RP. How do you keep it productive? 2) A colleague is acting out of standard. What do you do? 3) In your role, how do you keep gunplay as the last resort while still maintaining authority? Submit…",
+    "category": "Applications",
+    "page": "Whitelisted Job Application",
+    "section": "Section"
+  },
+  {
+    "title": "Changelog Archive",
+    "url": "/changelog/archive/",
+    "snippet": "Home / Changelog Changelog Archive Ongoing improvements, feature updates, and operational changes for Illicit Roleplay. Note: This changelog highlights major updates. Smaller balance tweaks and bug fixes are shipped continuously. Enter…",
+    "category": "Updates",
+    "page": "Changelog Archive",
+    "section": false
   },
   {
     "title": "Changelog",
     "url": "/changelog/",
-    "snippet": "IRP Changelog Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules and reporti",
-    "category": "Changelog"
+    "snippet": "Home / Changelog Changelog Ongoing improvements, feature updates, and operational changes for Illicit Roleplay. Note: This changelog highlights major updates. Smaller balance tweaks and bug fixes are shipped continuously. Enter Tip: search…",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": false
+  },
+  {
+    "title": "About Illicit Roleplay",
+    "url": "/docs/about.html",
+    "snippet": "Home / Docs / About About Est. 2026 Serious roleplay About Illicit Roleplay Illicit Roleplay (IRP) is a serious FiveM roleplay community built around long-form character development, immersive scenes and consistent, evidence-based…",
+    "category": "Docs",
+    "page": "About Illicit Roleplay",
+    "section": false
+  },
+  {
+    "title": "Who we are",
+    "url": "/docs/about.html#identity",
+    "snippet": "IRP is not a copy of any other server. We do not chase trends, win-at-all-costs gameplay or flavour-of-the-month mechanics. We are building a city that respects your time: a place where the rules are public, staff decisions are consistent…",
+    "category": "Docs",
+    "page": "About Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "What we value",
+    "url": "/docs/about.html#values",
+    "snippet": "Scene integrity Stay in character, respect outcomes and let moments breathe. The scene matters more than the scoreboard. Respect Firm rules, calm conversations and zero tolerance for harassment. We deal with problems through process, not…",
+    "category": "Docs",
+    "page": "About Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "What makes IRP different",
+    "url": "/docs/about.html#difference",
+    "snippet": "Common shortcut The IRP approach Hidden rules and inconsistent enforcement A public, versioned rulebook and full SOPs for every role in the city. Staff decisions by vibe or popularity Evidence-based tickets with clips, logs and a…",
+    "category": "Docs",
+    "page": "About Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "What IRP is not",
+    "url": "/docs/about.html#not",
+    "snippet": "Not a free-for-all deathmatch server: If you want constant combat without story, IRP will feel slow and strict. Not a scripted movie: Staff do not force outcomes. Players create the story; staff protect the conditions for it. Not a…",
+    "category": "Docs",
+    "page": "About Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Our promise to players",
+    "url": "/docs/about.html#promise",
+    "snippet": "You can read the rule before you break it. Rules and SOPs are public and linked from every page. Your report will be taken seriously. Tickets are triaged, reviewed on evidence and answered with a clear outcome. You can appeal. Warnings…",
+    "category": "Docs",
+    "page": "About Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Community expectations",
+    "url": "/docs/about.html#community",
+    "snippet": "We expect players to treat each other as collaborators, not obstacles. Protect the scene, respect boundaries, accept losing sometimes and bring problems to tickets instead of public channels. In return, you get a city where your…",
+    "category": "Docs",
+    "page": "About Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Documentation FAQ",
+    "url": "/docs/faq.html",
+    "snippet": "Home / Docs / FAQ FAQ Platform & community Updated Dec 2026 Documentation FAQ Answers to the questions players ask most about joining IRP, how the city works, how rules are enforced and how the website handles your data. For rule-specific…",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": false
+  },
+  {
+    "title": "Joining and access",
+    "url": "/docs/faq.html#joining",
+    "snippet": "Documentation FAQ — Joining and access",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "Is IRP free to join?",
+    "url": "/docs/faq.html#q-free",
+    "snippet": "Yes. Applying, reading the docs, joining the Discord and playing on the server are free. We do not sell whitelist access, gameplay advantages or rule exemptions.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Is there an age requirement?",
+    "url": "/docs/faq.html#q-age",
+    "snippet": "IRP is an 18+ preferred community. Maturity, communication and respect matter more than a number, but younger applicants should expect a higher bar on maturity and may be declined for fit. Characters and storylines must always be…",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How do I join the server?",
+    "url": "/docs/faq.html#q-how-join",
+    "snippet": "Complete the Server Whitelist application , copy the generated submission and post it in the server whitelist ticket in our Discord. Once approved, follow the onboarding instructions in Discord. Full steps are in Getting Started .",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How long does whitelist review take?",
+    "url": "/docs/faq.html#q-how-long",
+    "snippet": "Applications are reviewed by at least two staff members. The response target is 5 days. If you have not heard back after 5 days, open a ticket to follow up rather than submitting a second application.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "What happens if my application is denied?",
+    "url": "/docs/faq.html#q-denied",
+    "snippet": "You receive a denial with the main reason. You may reapply after 14 days. Use the feedback to improve your answers and show you understand the standard.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How do whitelisted jobs work?",
+    "url": "/docs/faq.html#q-whitelisted-jobs",
+    "snippet": "Police, EMS, Mechanic, Legal, Government and Business Ownership are whitelisted roles. Apply on the Whitelisted Job page , then wait for the interview and training process. Whitelisted roles are about creating roleplay for others, not…",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "City and systems",
+    "url": "/docs/faq.html#city",
+    "snippet": "Documentation FAQ — City and systems",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "What framework does IRP use?",
+    "url": "/docs/faq.html#q-stack",
+    "snippet": "A QBCore-based FiveM stack with curated, version-managed resources and server-authoritative logic. See Framework & Tech for the full overview.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "What should I do if a system bugs mid-scene?",
+    "url": "/docs/faq.html#q-bug",
+    "snippet": "Do not break character and do not exploit the bug. Finish the scene as reasonably as you can, then open a ticket with a clip and the steps to reproduce. If the bug caused a real loss, staff review it under the reimbursement policy.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can I get my items or money back after a robbery or death?",
+    "url": "/docs/faq.html#q-refund",
+    "snippet": "No. Losses from legitimate roleplay — robberies, raids, arrests, fines, deaths — are final. Reimbursement only covers verified losses caused by a server error, staff action or approved event fault. The exact rules are in the Staff & Admin…",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can I have more than one character?",
+    "url": "/docs/faq.html#q-alt",
+    "snippet": "Yes, where the server supports multiple character slots. Each character must be a separate person with separate knowledge, money and assets. Information learned by one character never carries over to another.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Are there set hours for activity?",
+    "url": "/docs/faq.html#q-timezone",
+    "snippet": "IRP is an international community. Events and staff coverage vary across time zones; announcements and Discord are the best places to see when things are happening.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Rules and reporting",
+    "url": "/docs/faq.html#rules",
+    "snippet": "Documentation FAQ — Rules and reporting",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "What counts as serious roleplay?",
+    "url": "/docs/faq.html#q-serious-rp",
+    "snippet": "Believable behaviour, consistent character choices, realistic pacing and respect for outcomes. Winning is not the goal; story is. The Handbook and SOP Library define the exact standards.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How do I report a rule break?",
+    "url": "/docs/faq.html#q-report",
+    "snippet": "Finish the scene in character, then open a Discord support ticket with a clip that includes at least 30 seconds before the incident and the outcome. Use the template in Reporting & Tickets . Never argue about the rules mid-scene.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Will staff step in mid-scene?",
+    "url": "/docs/faq.html#q-staff-help",
+    "snippet": "Usually no. Staff avoid interrupting roleplay and only intervene live for active exploitation, server stability, severe harassment or threats, doxxing, ban evasion, mass griefing or similarly serious conduct. Everything else is reviewed…",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How do appeals work?",
+    "url": "/docs/faq.html#q-appeal",
+    "snippet": "Warnings and strikes can be appealed within 48 hours; bans within 7 days. Open a ticket titled \"Appeal — [name or case ID]\" with your grounds. An uninvolved staff member reviews the original evidence and the SOP. Permanent ban appeals are…",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How often do rules and SOPs change?",
+    "url": "/docs/faq.html#q-rules-updated",
+    "snippet": "SOPs are reviewed quarterly and whenever a major system or policy changes. Every material change is versioned, dated and announced through the changelog. The online pages are always authoritative over offline PDFs.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Streaming and content creation",
+    "url": "/docs/faq.html#streaming",
+    "snippet": "Documentation FAQ — Streaming and content creation",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "Can I stream or record IRP?",
+    "url": "/docs/faq.html#q-stream",
+    "snippet": "Yes, and we love seeing the stories players tell. Respect privacy and roleplay: do not stream OOC staff sits or tickets, do not use a stream to metagame, and do not harass or hunt streamers for content.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can I use my clips as ticket evidence?",
+    "url": "/docs/faq.html#q-clips",
+    "snippet": "Yes. Keep clips unedited and include the lead-up and outcome. Staff may ask for the full local recording if a short clip misses context.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Website and data",
+    "url": "/docs/faq.html#website",
+    "snippet": "Documentation FAQ — Website and data",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "How does site search work?",
+    "url": "/docs/faq.html#q-search",
+    "snippet": "The search page indexes every SOP section, doc section, handbook page, application, changelog entry and resource with deep links to headings. Start typing on the Search page , or use the search link in the header on any page.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "What data does the website collect?",
+    "url": "/docs/faq.html#q-data",
+    "snippet": "The public site is static and contains no analytics or ad trackers. Application forms run in your browser and generate a text submission that you post in Discord — the site does not store your answers. Status and changelog calls go only to…",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Why does server status sometimes look wrong?",
+    "url": "/docs/faq.html#q-status-wrong",
+    "snippet": "Status is fetched from the API and from server data. During restarts or API outages the page may show stale or unknown values. Check the Status page again shortly; if the issue continues, report it in Discord.",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Why do the PDFs and DOCX files not match the site exactly?",
+    "url": "/docs/faq.html#q-downloads",
+    "snippet": "Online SOPs are the authoritative, current version. The downloadable pack is a convenience snapshot that may lag behind recent edits. Always check the version and effective date on the online SOP. Player FAQ Search all docs Ask in Discord",
+    "category": "Docs",
+    "page": "Documentation FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Framework & Tech",
+    "url": "/docs/framework.html",
+    "snippet": "Home / Docs / Framework & Tech Technical Architecture overview No secrets, only standards Framework & Tech IRP runs on a modern FiveM stack with a simple bias: stability, performance and long-term maintainability come before flashy…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": false
+  },
+  {
+    "title": "The stack at a glance",
+    "url": "/docs/framework.html#stack",
+    "snippet": "Layer What we use Why it matters to players Game server FiveM with a QBCore-based framework and curated, version-managed resources Familiar roleplay systems, stable updates and predictable behaviour. Server logic Server-authoritative…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": "Section"
+  },
+  {
+    "title": "Performance philosophy",
+    "url": "/docs/framework.html#performance",
+    "snippet": "Event-driven, not polled: Resources react to events instead of running heavy loops every frame. Low tick usage: Idle systems should cost effectively nothing. Performance work is part of every feature review. Clean NUI: Interfaces are…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": "Section"
+  },
+  {
+    "title": "How the pieces connect",
+    "url": "/docs/framework.html#architecture",
+    "snippet": "Client The game client renders the world, captures input and requests actions. It is never trusted to decide outcomes. Server authority The server validates every action — money, items, damage, arrests, treatments — against the rules and…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": "Section"
+  },
+  {
+    "title": "Security and fairness",
+    "url": "/docs/framework.html#security",
+    "snippet": "Server-side validation Clients send intent; the server decides. Damage, money, items and permissions are validated server-side. Least privilege Staff tools follow the same tiered permissions as the Staff SOP. Staff accounts use two-factor…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": "Section"
+  },
+  {
+    "title": "Reliability and change management",
+    "url": "/docs/framework.html#reliability",
+    "snippet": "Staged changes: Scripts are reviewed and tested before deployment. Emergency fixes are documented afterwards. Backups: Database backups run on a schedule and are verified by restore tests, not just presumed to work. Restart discipline…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": "Section"
+  },
+  {
+    "title": "The website you are reading",
+    "url": "/docs/framework.html#website",
+    "snippet": "Static and fast: The site is pre-rendered HTML, CSS and JavaScript hosted on GitHub Pages. No database is needed to read docs or SOPs. Search built in: A generated section-level search index covers every SOP, doc, handbook page…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": "Section"
+  },
+  {
+    "title": "Technical terms in plain language",
+    "url": "/docs/framework.html#glossary",
+    "snippet": "Term Plain meaning Resource A script or bundle of scripts that adds a system to the FiveM server. NUI The in-game HTML-based interface (menus, HUD, dispatch screens). Server-authoritative The server, not the player's computer, decides what…",
+    "category": "Docs",
+    "page": "Framework & Tech",
+    "section": "Section"
+  },
+  {
+    "title": "Getting Started",
+    "url": "/docs/getting-started.html",
+    "snippet": "Home / Docs / Getting Started Guide 10 minute read New players Getting Started This guide takes you from a first-time visitor to a ready player: what to read, how to apply, how to create a character and how to make your first night in the…",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": false
+  },
+  {
+    "title": "1. Before you apply",
+    "url": "/docs/getting-started.html#before",
+    "snippet": "You do not need a finished backstory or years of roleplay experience. You do need a mature attitude and a basic understanding of what serious roleplay is. Take ten minutes to check these off. Read the Handbook. Know the golden rule, No…",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": "Section"
+  },
+  {
+    "title": "2. Apply to join",
+    "url": "/docs/getting-started.html#apply",
+    "snippet": "Open the Server Whitelist application Fill in the form on the Server Whitelist page . Answer in your own words — staff are looking for maturity and understanding, not perfect grammar. Generate your submission The form turns your answers…",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": "Section"
+  },
+  {
+    "title": "3. Create your character",
+    "url": "/docs/getting-started.html#character",
+    "snippet": "Your first character should be someone you can play for months without getting bored. Keep it grounded. Good first characters A mechanic who wants to own their own shop A taxi driver with a gambling problem A nursing student working nights…",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": "Section"
+  },
+  {
+    "title": "4. Your first day in the city",
+    "url": "/docs/getting-started.html#first-day",
+    "snippet": "Your first session sets the tone. You are not expected to know every keybind or system immediately; you are expected to be honest, calm and in character. Introduce yourself: Walk, talk and interact with people. Ask where things are IC —…",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": "Section"
+  },
+  {
+    "title": "5. Your first week",
+    "url": "/docs/getting-started.html#first-week",
+    "snippet": "Goal How to do it Make three contacts Meet a neighbor, a coworker and someone on the other side of the law. Stories live in relationships. Try a legal job Earn money, learn the city map and show other players that you can create scenes…",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": "Section"
+  },
+  {
+    "title": "If something goes wrong",
+    "url": "/docs/getting-started.html#support",
+    "snippet": "Situation What to do Rule break during a scene Finish the scene IC, save the clip with 30 seconds before and after, then open a ticket with the template in Reporting & Tickets . Bug or broken system Finish the scene as reasonably as you…",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": "Section"
+  },
+  {
+    "title": "Next reads",
+    "url": "/docs/getting-started.html#next",
+    "snippet": "Handbook Rules, reporting, glossary and FAQs. Civilian SOP Core in-city standards and crime tiers. Systems & Resources What to expect from jobs, police, EMS and the economy.",
+    "category": "Docs",
+    "page": "Getting Started",
+    "section": "Section"
+  },
+  {
+    "title": "Goals & Priorities",
+    "url": "/docs/goals.html",
+    "snippet": "Home / Docs / Goals Direction Reviewed quarterly Living document Goals & Priorities IRP is built for longevity — a city where players can invest in stories that continue for months, not minutes. This page explains what we are working…",
+    "category": "Docs",
+    "page": "Goals & Priorities",
+    "section": false
+  },
+  {
+    "title": "Current priorities",
+    "url": "/docs/goals.html#priorities",
+    "snippet": "Priority What it means in practice You will notice it when… Onboarding Clearer rules, better applications, guided first-week experiences and faster answers for new players. New players understand what to do before they first log in…",
+    "category": "Docs",
+    "page": "Goals & Priorities",
+    "section": "Section"
+  },
+  {
+    "title": "Long-term goals",
+    "url": "/docs/goals.html#long-term",
+    "snippet": "City depth Expand faction depth for gangs, businesses, legal and government roles. Build a living city through seasonal events, evolving story arcs and player-driven outcomes. Create an economy where businesses, jobs and crime interact in…",
+    "category": "Docs",
+    "page": "Goals & Priorities",
+    "section": "Section"
+  },
+  {
+    "title": "How we measure success",
+    "url": "/docs/goals.html#metrics",
+    "snippet": "Player count is a vanity metric. These are the numbers and signals we actually watch. Returning players Are people coming back weeks later to continue their story? Retention matters more than peaks. Ticket quality Are reports resolved with…",
+    "category": "Docs",
+    "page": "Goals & Priorities",
+    "section": "Section"
+  },
+  {
+    "title": "What we will not do",
+    "url": "/docs/goals.html#non-goals",
+    "snippet": "Chase player count We will not loosen enforcement or bend the rules to fill the server. The right players matter more than more players. Pay-to-win We will not sell power, outcomes, whitelist access or second chances. Feature bloat We will…",
+    "category": "Docs",
+    "page": "Goals & Priorities",
+    "section": "Section"
+  },
+  {
+    "title": "How players shape direction",
+    "url": "/docs/goals.html#feedback",
+    "snippet": "Suggestions: Open a ticket in Discord with a concrete problem and a proposed solution. Short, specific suggestions are easiest to act on. Balance reports: If a system is making scenes unfair or unfun, report it with examples. Evidence…",
+    "category": "Docs",
+    "page": "Goals & Priorities",
+    "section": "Section"
+  },
+  {
+    "title": "IRP Documentation",
+    "url": "/docs/",
+    "snippet": "Home / Docs Documentation Version 2.0 Public and open IRP Documentation Everything you need to understand how Illicit Roleplay works — how to join, how the city is built, what systems you will use and how we keep the experience fair…",
+    "category": "Docs",
+    "page": "IRP Documentation",
+    "section": false
+  },
+  {
+    "title": "Core documentation",
+    "url": "/docs/#guides",
+    "snippet": "Start here Getting Started Apply, join the city, set up your first character and get your first day right. Who we are About IRP Our mission, values, identity and what we promise players and staff. Direction Goals & Priorities Where IRP is…",
+    "category": "Docs",
+    "page": "IRP Documentation",
+    "section": "Section"
+  },
+  {
+    "title": "Your first three steps",
+    "url": "/docs/#start-here",
+    "snippet": "Read the Handbook The Handbook explains the rules every player is held to: No RDM, No VDM, Fear RP, NLR, scene integrity and evidence-based reports. Pick your lane Civilian life, organized crime or emergency services. Each has an SOP that…",
+    "category": "Docs",
+    "page": "IRP Documentation",
+    "section": "Section"
+  },
+  {
+    "title": "How the city fits together",
+    "url": "/docs/#city",
+    "snippet": "Layer What it covers Read more Rules & conduct Player rules, scene standards, roleplay definitions and reporting Handbook · SOP Library Gameplay systems Jobs, economy, police, medical, crime, inventory, vehicles Systems & Resources…",
+    "category": "Docs",
+    "page": "IRP Documentation",
+    "section": "Section"
+  },
+  {
+    "title": "SOPs and handbook",
+    "url": "/docs/#sops",
+    "snippet": "The SOP Library holds the full standard operating procedures for each role. The Handbook holds player-facing rules, reporting guidance, common questions and the glossary. Offline PDF and DOCX copies live in Downloads , but the online pages…",
+    "category": "Docs",
+    "page": "IRP Documentation",
+    "section": "Section"
+  },
+  {
+    "title": "Systems & Resources",
+    "url": "/docs/systems.html",
+    "snippet": "Home / Docs / Systems In the city Plain language Player guide Systems & Resources What actually happens in the city. This page explains the major systems you will touch — emergency services, jobs, the economy, criminal progression…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": false
+  },
+  {
+    "title": "Law enforcement and emergency services",
+    "url": "/docs/systems.html#emergency",
+    "snippet": "Dispatch and calls: Emergency calls are routed to on-duty LEO and EMS with location, call type and updates. Witnesses should give clear, calm information IC. MDT: Officers use the Mobile Data Terminal for vehicle and person lookups…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": "Section"
+  },
+  {
+    "title": "Jobs and whitelisted roles",
+    "url": "/docs/systems.html#jobs",
+    "snippet": "Role What the role does How to join Civilian jobs Entry-level and service work that lets any character earn legally, meet people and learn the city. Find jobs through in-city roleplay and job points. Police Patrol, investigations, traffic…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": "Section"
+  },
+  {
+    "title": "Economy and money",
+    "url": "/docs/systems.html#economy",
+    "snippet": "Earned, not spawned: Money comes from work, trade and risk. Staff do not hand out cash outside verified refunds for server errors. Risk and reward: Legal jobs are steady; criminal income is higher but carries risk of loss, arrest and…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": "Section"
+  },
+  {
+    "title": "Criminal progression",
+    "url": "/docs/systems.html#crime",
+    "snippet": "Risk and consequence: Heat, investigations and confiscation follow criminal activity. Gang SOP and Civilian SOP define crime tiers from street robberies to major heists. Conflict rules: No random deathmatch and no vehicle deathmatch…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": "Section"
+  },
+  {
+    "title": "Vehicles and world systems",
+    "url": "/docs/systems.html#vehicles",
+    "snippet": "Vehicle classes and balance: Vehicles have distinct roles and handling profiles. Supercars are not off-road trucks, and normal traffic cars cannot outrun a pursuit forever. Garages and ownership: Owned vehicles are stored persistently. Car…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": "Section"
+  },
+  {
+    "title": "Quality of life and safety",
+    "url": "/docs/systems.html#qol",
+    "snippet": "Clear interaction UI Targeting and interaction menus are designed for clarity and performance — no hunting through nested menus mid-scene. Fair inventory Weight and slot limits are consistent, and item handling avoids exploits that let one…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": "Section"
+  },
+  {
+    "title": "What we expect around every system",
+    "url": "/docs/systems.html#expectations",
+    "snippet": "Situation Expected player behaviour A system bugs during a scene Stay in character as reasonably as possible, avoid exploiting the bug, and report it afterwards with a clip. You find an exploit Report to Lead immediately. Using it for gain…",
+    "category": "Docs",
+    "page": "Systems & Resources",
+    "section": "Section"
+  },
+  {
+    "title": "Downloads & Print Packs",
+    "url": "/downloads/",
+    "snippet": "Home / Downloads Downloads Offline print packs SOP version 2.0 Downloads & Print Packs Take the rulebook offline. Every SOP is available as a PDF and an editable DOCX, plus one complete ZIP pack for printing, reading or sharing with your…",
+    "category": "Resources",
+    "page": "Downloads & Print Packs",
+    "section": false
+  },
+  {
+    "title": "The complete pack",
+    "url": "/downloads/#pack",
+    "snippet": "Everything in one download IRP SOP Pack — DOCX & PDF (ZIP) contains all four SOPs in both formats: Civilian, Gang & Organized Crime, LEO & EMS, and Staff & Admin. Download the Full Pack (ZIP) Read the SOP Library online",
+    "category": "Resources",
+    "page": "Downloads & Print Packs",
+    "section": "Section"
+  },
+  {
+    "title": "Individual documents",
+    "url": "/downloads/#documents",
+    "snippet": "Document Online version PDF DOCX Civilian SOP Conduct, Fear RP, NLR, escalation, crime tiers, hostages Read online PDF DOCX Gang & Organized Crime SOP Gangs, territory, conflict ladder, heists, alliances Read online PDF DOCX LEO & EMS SOP…",
+    "category": "Resources",
+    "page": "Downloads & Print Packs",
+    "section": "Section"
+  },
+  {
+    "title": "Not sure what to read first?",
+    "url": "/downloads/#other",
+    "snippet": "Handbook Player rules at a glance, reporting guide, FAQs and glossary. Getting Started How to apply, create a character and survive your first week. Search the site Find any rule or term across every SOP, doc and update. Printing tip: The…",
+    "category": "Resources",
+    "page": "Downloads & Print Packs",
+    "section": "Section"
+  },
+  {
+    "title": "Player FAQ",
+    "url": "/handbook/faq.html",
+    "snippet": "Home / Handbook / FAQ Player FAQ Scenes, rules & reports Updated Dec 2026 Player FAQ Practical answers to the questions that come up in the city. For joining, systems and website questions, see the Documentation FAQ .",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": false
+  },
+  {
+    "title": "Scenes and roleplay",
+    "url": "/handbook/faq.html#scenes",
+    "snippet": "Player FAQ — Scenes and roleplay",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "Someone is breaking rules in my scene. What do I do?",
+    "url": "/handbook/faq.html#q-rule-break-in-scene",
+    "snippet": "Finish the scene in character. Do not accuse them, argue on voice or stop roleplay. Save your clip with the lead-up and outcome, then open a Report Player ticket. Staff review it afterwards.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can staff fix things in the middle of a scene?",
+    "url": "/handbook/faq.html#q-staff-mid-scene",
+    "snippet": "Staff avoid interrupting roleplay. They intervene live only for active exploitation, server stability, severe harassment or threats, doxxing, ban evasion, mass griefing or similarly serious situations. Everything else is handled by ticket…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "I died. What do I remember? (NLR)",
+    "url": "/handbook/faq.html#q-my-death",
+    "snippet": "You forget the events leading to your death and may not return to the death scene or seek revenge for at least 30 minutes. Injuries and lost items stay lost. Revenge killing after respawn is a rule break even if you later learn who was…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "I was robbed at gunpoint. Can I fight back?",
+    "url": "/handbook/faq.html#q-robbed",
+    "snippet": "Only if you have a realistic chance. Fear RP requires you to comply with credible threats you cannot reasonably beat — outnumbered, outgunned, held at gunpoint with no escape. A brave character can still be defiant in words, but ignoring a…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can I be robbed or killed while AFK?",
+    "url": "/handbook/faq.html#q-afk",
+    "snippet": "Do not go AFK in an active public scene where your character can be robbed or hurt; roleplay your absence believably or find a safe spot. Deliberately AFK-farming in risky areas is not protection from in-character consequences.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Someone attacked me for no reason. Is that RDM?",
+    "url": "/handbook/faq.html#q-random-fight",
+    "snippet": "Possibly. Violence needs a roleplay cause, clear escalation and a chance to respond. If there was no build-up, demand or recognisable reason, save the clip and report it. Staff review the lead-up carefully because context matters.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can I finish a downed player?",
+    "url": "/handbook/faq.html#q-kill-downed",
+    "snippet": "Generally no. Once someone is down and no longer a threat, stop fighting and call EMS or police. Execution requires a clear, recorded story reason and is always reviewed by staff. Finishing downed players for loot is not acceptable.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "What are the rules for hostages?",
+    "url": "/handbook/faq.html#q-hostages",
+    "snippet": "Hostages must be real players, demands must be reasonable, negotiations are capped at two rounds and the scene should not drag past 30 minutes without development. Killing a hostage needs a clear story trigger and is reviewed by staff…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Crime and conflict",
+    "url": "/handbook/faq.html#crime",
+    "snippet": "Player FAQ — Crime and conflict",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "Can I rob a store or bank?",
+    "url": "/handbook/faq.html#q-heist",
+    "snippet": "Yes, within the crime tiers in the Civilian SOP. Street crimes need no approval, commercial robberies follow the Tier 2 standards and give 30 minutes between jobs for the same crew, and major heists need a written Tier 3 plan approved by…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How do I start or join a gang?",
+    "url": "/handbook/faq.html#q-gang-start",
+    "snippet": "Join an official gang through their in-character recruitment roleplay, or start an unofficial crew. Any crew of four or more doing organized crime must register a lead with staff. Official status is approved separately after an interview…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Are drive-bys allowed?",
+    "url": "/handbook/faq.html#q-driveby",
+    "snippet": "Only with prior roleplay, identifiable targets, a believable reason and a valid scene. Drive-bys at spawn areas, hospitals or police stations, or shooting at random vehicles, are prohibited.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "I was arrested with no reason. What now?",
+    "url": "/handbook/faq.html#q-cops",
+    "snippet": "Stay in character, comply with the arrest and take it to court or a ticket afterwards. If the officer had no roleplay basis for the stop or used excessive force, report it with a clip. Arguing or fighting mid-arrest usually makes the scene…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Reports and sanctions",
+    "url": "/handbook/faq.html#reports",
+    "snippet": "Player FAQ — Reports and sanctions",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "Do I need clips to report?",
+    "url": "/handbook/faq.html#q-clips",
+    "snippet": "Clips are strongly recommended for any scene-based report. Screenshots help with specific details but rarely show context. Staff may check logs where relevant, but a report with a clear clip is much faster and stronger.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How long does a report take?",
+    "url": "/handbook/faq.html#q-how-long-report",
+    "snippet": "Targets are 2 hours for urgent live issues, 24 hours for standard finished-scene reports and 48 hours for low-priority questions. Complex cases with lots of evidence take longer. Reply once in the ticket if it passes its target without a…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "What sanctions can I get?",
+    "url": "/handbook/faq.html#q-sanctions",
+    "snippet": "Coaching or a verbal warning → written warning (active 30 days) → Strike 1 (active 90 days, usually with a short cool-off) → Strike 2 with a 1–7 day ban (active 180 days) → permanent ban. Serious violations such as cheating, doxxing, hate…",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How do I appeal?",
+    "url": "/handbook/faq.html#q-appeal",
+    "snippet": "Open a Discord ticket titled \"Appeal — [your name or case ID]\" within 48 hours for a warning or strike, or within 7 days for a ban. State your grounds clearly. An uninvolved staff member reviews it; permanent bans are decided by Lead.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "What happens if someone files a false report?",
+    "url": "/handbook/faq.html#q-false-report",
+    "snippet": "Honest mistakes are fine — evidence is sometimes unclear. Deliberately falsified evidence, edited clips or using reports to harass someone is a serious violation. Both sides are heard before anyone is sanctioned.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Whitelisted roles and staff",
+    "url": "/handbook/faq.html#roles",
+    "snippet": "Player FAQ — Whitelisted roles and staff",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "How do I become police or EMS?",
+    "url": "/handbook/faq.html#q-leo-ems",
+    "snippet": "Submit a Whitelisted Job application , complete the interview and pass training. Read the full LEO & EMS SOP before applying. These roles are about creating scenes for others, not winning.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can I join the staff team?",
+    "url": "/handbook/faq.html#q-staff-apply",
+    "snippet": "Staff applications require at least 30 days of active, clean play and a mature, consistent attitude. Apply through the Staff Team application . Accepted staff complete a probationary period and are trained on the Staff & Admin SOP.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "How do I report a staff member?",
+    "url": "/handbook/faq.html#q-report-staff",
+    "snippet": "Open a Staff Report ticket and ask for a member of the Lead team. The reported staff member is recused. Retaliation against anyone for reporting staff is itself a removable offence.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Technical and community",
+    "url": "/handbook/faq.html#tech",
+    "snippet": "Player FAQ — Technical and community",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Section"
+  },
+  {
+    "title": "My game crashed mid-scene. Am I combat logging?",
+    "url": "/handbook/faq.html#q-crash",
+    "snippet": "Not if it was a genuine crash. Rejoin as soon as you can and continue the scene honestly. Repeated \"crashes\" whenever you are losing a fight are treated as combat logging.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "I found a bug or exploit. What should I do?",
+    "url": "/handbook/faq.html#q-bug",
+    "snippet": "Report it in a Bug ticket. For an active exploit, message the Lead team immediately. Do not test it on other players or use it for any gain — even once — because that is a zero-tolerance violation.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Can I stream on IRP?",
+    "url": "/handbook/faq.html#q-stream",
+    "snippet": "Yes. Do not stream OOC staff sits or tickets, do not use a stream to metagame, and do not hunt or harass streamers for content. Treat everyone in your stream with the same respect as any other player.",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "I still need help. Where do I ask?",
+    "url": "/handbook/faq.html#q-more-help",
+    "snippet": "Open a support ticket in the IRP Discord . Use the site search to check the SOPs and docs first — it indexes every section and update. Reporting & Tickets Glossary Search the site",
+    "category": "Handbook",
+    "page": "Player FAQ",
+    "section": "Subsection"
+  },
+  {
+    "title": "Glossary",
+    "url": "/handbook/glossary.html",
+    "snippet": "Home / Handbook / Glossary Glossary Every term used in the rules Updated Dec 2026 Glossary The shared language of Illicit Roleplay. If a term appears in a SOP, a ticket or a staff decision, it is defined here in plain language. Jump to…",
+    "category": "Handbook",
+    "page": "Glossary",
+    "section": false
+  },
+  {
+    "title": "Roleplay fundamentals",
+    "url": "/handbook/glossary.html#rp",
+    "snippet": "Term Meaning IC (In Character) Anything said or done as your character inside the world of Los Santos. OOC (Out of Character) Anything said or done as the real player, outside the fiction. OOC talk does not belong in active scenes. Scene A…",
+    "category": "Handbook",
+    "page": "Glossary",
+    "section": "Section"
+  },
+  {
+    "title": "Conflict and conduct",
+    "url": "/handbook/glossary.html#conflict",
+    "snippet": "Term Meaning RDM Random Deathmatch — killing or attacking another player without a valid roleplay reason, escalation and chance to respond. VDM Vehicle Deathmatch — using a vehicle as a weapon without a clear in-character threat and prior…",
+    "category": "Handbook",
+    "page": "Glossary",
+    "section": "Section"
+  },
+  {
+    "title": "Crime and heists",
+    "url": "/handbook/glossary.html#crime",
+    "snippet": "Term Meaning Tier 1 · Street crime Small opportunistic crime — pocket robbery, phone snatch, carjacking, small drug sale. No approval needed. Tier 2 · Commercial crime Planned store, ATM or jewelry robbery. Needs a plan, exit and…",
+    "category": "Handbook",
+    "page": "Glossary",
+    "section": "Section"
+  },
+  {
+    "title": "LEO and EMS",
+    "url": "/handbook/glossary.html#leo",
+    "snippet": "Term Meaning LEO Law Enforcement Officer — sworn police characters. EMS Emergency Medical Services — neutral medical responders who triage, treat and transport. Dispatch The system and role that receives emergency calls and assigns units…",
+    "category": "Handbook",
+    "page": "Glossary",
+    "section": "Section"
+  },
+  {
+    "title": "Staff and sanctions",
+    "url": "/handbook/glossary.html#staff",
+    "snippet": "Term Meaning Ticket A private support thread in the IRP Discord used for reports, appeals, bugs, refunds and questions. Priority (P0–P3) How urgently a ticket is handled: P0 critical, P1 urgent, P2 standard, P3 low. Evidence standard What…",
+    "category": "Handbook",
+    "page": "Glossary",
+    "section": "Section"
+  },
+  {
+    "title": "Handbook",
+    "url": "/handbook/",
+    "snippet": "Home / Handbook Player Handbook Version 2.0 Read before you play Handbook The day-to-day rulebook for every player in Illicit Roleplay: what we expect in scenes, how to report problems properly and what the words we use actually mean. The…",
+    "category": "Handbook",
+    "page": "Handbook",
+    "section": false
+  },
+  {
+    "title": "The rules at a glance",
+    "url": "/handbook/#rules",
+    "snippet": "These are the standards every player is held to, in every scene, regardless of role. Each rule is expanded in the Civilian SOP and the role-specific SOPs. Stay in character Keep IC and OOC separate. No OOC arguments, accusations or rule…",
+    "category": "Handbook",
+    "page": "Handbook",
+    "section": "Section"
+  },
+  {
+    "title": "New player checklist",
+    "url": "/handbook/#new-player",
+    "snippet": "Read this handbook and the Civilian SOP. Ten minutes now saves a ticket later. Apply and get whitelisted. Use the Server Whitelist application and submit it in Discord. Create a grounded first character. Realistic name, simple goals, at…",
+    "category": "Handbook",
+    "page": "Handbook",
+    "section": "Section"
+  },
+  {
+    "title": "Who to ask for what",
+    "url": "/handbook/#who-to-ask",
+    "snippet": "You need… Go to… A rule explained or a scene question answered Discord support ticket — General / Question To report a rule break or player Discord support ticket — Report Player, using the reporting guide To appeal a warning, strike or…",
+    "category": "Handbook",
+    "page": "Handbook",
+    "section": "Section"
+  },
+  {
+    "title": "More detail",
+    "url": "/handbook/#more",
+    "snippet": "When you need the exact standard, the SOPs and documentation go deeper than this handbook: SOP Library Civilian, Gang, LEO/EMS and Staff/Admin procedures. Documentation How to join, city systems, framework, goals and platform FAQs…",
+    "category": "Handbook",
+    "page": "Handbook",
+    "section": "Section"
+  },
+  {
+    "title": "Reporting & Tickets",
+    "url": "/handbook/reporting.html",
+    "snippet": "Home / Handbook / Reporting Handbook Reporting & Appeals Evidence-based Reporting & Tickets How to report a problem in a way that gets a fair, consistent outcome. Reports are read by real people who were not in your scene — clear evidence…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": false
+  },
+  {
+    "title": "When to report",
+    "url": "/handbook/reporting.html#when",
+    "snippet": "Report after the scene RDM, VDM, or violence with no valid roleplay build-up Metagaming, powergaming, Fail RP, combat logging NLR violations, revenge killing, spawn or hospital camping Unfair hostage, robbery or gang conflict behaviour LEO…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "How to submit a report",
+    "url": "/handbook/reporting.html#how",
+    "snippet": "Finish the scene IC Do not argue about rules on voice or in chat. Note the time, location, player names and IDs involved. Save the evidence Clip the incident with at least 30 seconds before the rule break and the outcome after it. Do not…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "Ticket format",
+    "url": "/handbook/reporting.html#template",
+    "snippet": "Time / Date (with timezone): Location: Players or IDs involved: Ticket type: Report Player / Appeal / Bug & Exploit / Refund / Staff Report / Question Summary (facts only): What happened, in order, without insults or assumptions. What rule…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "Evidence standards",
+    "url": "/handbook/reporting.html#evidence",
+    "snippet": "Evidence What makes it strong Common weakness Video clip Shows the lead-up, the rule break and the outcome; clear audio; unedited; timestamp visible or stated. Starts after the key moment or cuts before the outcome. Screenshot Supports a…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "Ticket types and response targets",
+    "url": "/handbook/reporting.html#ticket-types",
+    "snippet": "Ticket type Use it for Target response P0 · Critical Active exploitation, crashes, doxxing, threats to real people, illegal content Immediate — escalated to Lead P1 · Urgent Ongoing mass RDM, severe harassment, live scene being ruined…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "What happens after you report",
+    "url": "/handbook/reporting.html#after",
+    "snippet": "A staff member triages the ticket, checks the priority and acknowledges it. They collect evidence from both sides and check logs where needed. They decide whether a rule or SOP was broken on the balance of probabilities. They choose the…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "Appeals",
+    "url": "/handbook/reporting.html#appeals",
+    "snippet": "Deadline: 48 hours for warnings and strikes; 7 days for bans. How: Open a Discord ticket titled Appeal — [your name or case ID] . Include the case ID if you have it and your grounds: new evidence, procedural error, misidentification, or a…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "Reporting a staff member",
+    "url": "/handbook/reporting.html#reporting-staff",
+    "snippet": "Open a ticket tagged Staff Report and ask for a member of the Lead team. Include the staff member's name, the case ID, what happened and any evidence. The reported staff member is recused from your case, and retaliation against anyone who…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "Reimbursements",
+    "url": "/handbook/reporting.html#reimbursements",
+    "snippet": "Refunds are only for losses caused by a verified server error, staff action during an intervention, or an approved event fault. Items or money lost through legitimate roleplay — robberies, raids, arrests, deaths, scams, fines — are never…",
+    "category": "Handbook",
+    "page": "Reporting & Tickets",
+    "section": "Section"
+  },
+  {
+    "title": "Illicit Roleplay",
+    "url": "/",
+    "snippet": "Now recruiting FiveM / Serious Roleplay / Est. 2026 Illicit Roleplay A city built for long-form stories , not quick wins. Real consequences, earned escalation, and a rulebook that lives in the open. Choose your lane — civilian, underworld…",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": false
+  },
+  {
+    "title": "Roleplay with weight.",
+    "url": "/#standard-title",
+    "snippet": "IRP runs on a production mindset. Scenes have beginnings, middles, and consequences. Staff act on evidence, not volume. Players protect the story even when it costs them. Read the Handbook “Finish the scene in character. If something is…",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Scene integrity",
+    "url": "/#scene-integrity",
+    "snippet": "Stay in character, play the loss, and never break the scene to win an argument. Combat logging, stalling, and RP-breaking are treated as serious breaches. No RDM / No VDM / No powergaming 02",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Earned escalation",
+    "url": "/#earned-escalation",
+    "snippet": "Force has a reason and a paper trail. Criminal crews build conflict through story, LEO escalates proportionally, and every side leaves room for roleplay. Escalation over ambush 03",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Real consequences",
+    "url": "/#real-consequences",
+    "snippet": "Injuries, arrests, robberies, and losses stick. Characters grow through setbacks, not by resetting the scene. What happens in the city matters next shift. Continuity over convenience 02 / Choose your story",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Every role leaves a mark.",
+    "url": "/#paths-title",
+    "snippet": "Three lanes, one city. Each comes with its own SOP, expectations, and room for ambitious characters. Read the standard before you step in. 01 / Civilian",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Civilian Life",
+    "url": "/#civilian-life",
+    "snippet": "Business owners, cab drivers, journalists, street crews. Own the everyday texture of the city and turn ordinary encounters into stories worth remembering. Civilian SOP → 02 / Underworld",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Organised Crime",
+    "url": "/#organised-crime",
+    "snippet": "Territory, trust, and slow-burn conflict. Build a crew, earn respect, and understand that escalation is a story decision — never a spawn-room reflex. Gang SOP → 03 / Emergency Services",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "LEO & EMS",
+    "url": "/#leo-ems",
+    "snippet": "Professional policing and medical roleplay with proportionality, documentation, and neutrality at its core. Protect the public, not your stats. LEO / EMS SOP → 03 / Dispatch notes",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Fresh off the press.",
+    "url": "/#updates-title",
+    "snippet": "Every meaningful change to the city — feature drops, balance passes, policy updates, and website releases — is logged in public. Open Changelog Announcements Archive",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Older patches, kept on record.",
+    "url": "/#older-patches-kept-on-record",
+    "snippet": "Nothing gets erased. Browse previous updates by month and see how the city has evolved. Browse the Archive 13 Feb 2026 Website",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Applications portal added",
+    "url": "/#applications-portal-added",
+    "snippet": "Join and whitelist applications with structured questionnaires, plus a new announcements page for official posts. 13 Feb 2026 Website",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Global search and status banner",
+    "url": "/#global-search-and-status-banner",
+    "snippet": "Search across docs, SOPs, handbook, and downloads — with changelog and support one click from every page. 12 Feb 2026 Core",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Production website and SOP suite deployed",
+    "url": "/#production-website-and-sop-suite-deployed",
+    "snippet": "The official IRP site goes live on GitHub Pages with the full SOP pack, downloads, handbook, and Discord-first support. View every update → Synced from the live changelog 04 / Field manual",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "The rulebook, in public.",
+    "url": "/#sops-title",
+    "snippet": "No hidden rules. No selective enforcement. Four detailed SOPs define exactly how every role is expected to operate in the city. 01",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Civilian SOP",
+    "url": "/#civilian-sop",
+    "snippet": "In-city conduct, scene integrity, Fear RP, escalation, and how to report issues after a scene ends. All players Foundations ↗ 02",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Gang SOP",
+    "url": "/#gang-sop",
+    "snippet": "Territory standards, conflict escalation, hostages, robberies, and how organised crews build long-term story. Underworld Conflict ↗ 03",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "LEO / EMS SOP",
+    "url": "/#leo-ems-sop",
+    "snippet": "Proportional force, detainment, investigations, medical triage, and professional conduct on and off duty. Emergency services Professionalism ↗ 04",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Staff / Admin SOP",
+    "url": "/#staff-admin-sop",
+    "snippet": "Ticket workflow, evidence standards, graduated enforcement, appeals, and the line between IC and OOC authority. Staff only Enforcement ↗ SOP Library Download Full Pack All Downloads PDF + DOCX available Recruitment / Open",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Your story starts tonight.",
+    "url": "/#join-title",
+    "snippet": "Whitelist applications are reviewed by real staff, not bots. Tell us how you think, how you lose, and what kind of story you want to build. If that sounds like you, the city is waiting. Start Whitelist Application All Applications 01 Apply…",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Everything else, one click out.",
+    "url": "/#resources-title",
+    "snippet": "Deep documentation, reporting standards, downloads, live service status, and the Discord hub — all connected. ↗ Read / Deep dive",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Documentation",
+    "url": "/#documentation",
+    "snippet": "City systems, framework, economy, goals, FAQ, and onboarding in plain language. ↗ Rules / Reporting",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Handbook",
+    "url": "/#handbook",
+    "snippet": "The reporting guide, evidence standards, glossary, and answers to common questions. ↗ Library / Files",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Downloads",
+    "url": "/#downloads",
+    "snippet": "Every SOP as PDF and DOCX, plus the complete pack in one ZIP. ↗ Newsroom / Staff",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
   },
   {
     "title": "Announcements",
-    "url": "/announcements/",
-    "snippet": "IRP Announcements Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules and rep",
-    "category": "Announcements"
+    "url": "/#announcements",
+    "snippet": "Official operations notes and major change highlights from staff. ↗ Live / Services",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Server Status",
+    "url": "/#server-status",
+    "snippet": "Availability, population, Discord counts, and the latest refresh time. ↗ Community / HQ",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Discord",
+    "url": "/#discord",
+    "snippet": "Support tickets, applications follow-up, announcements, and the player community.",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Subsection"
+  },
+  {
+    "title": "Civilian SOP",
+    "url": "/sops/civilian.html",
+    "snippet": "Home / SOPs / Civilian SOP 01 · Civilian Version 2.0 Effective 28 Dec 2026 Civilian SOP How every player behaves in the city — civilians, business owners, criminals and anyone in between. This SOP covers character rules, life and death…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": false
+  },
+  {
+    "title": "1. Core standards",
+    "url": "/sops/civilian.html#sec-standards",
+    "snippet": "Serious roleplay means every action has a believable cause and a believable consequence. You are playing a person in a city, not controlling a scoreboard. The following standards apply everywhere, at all times. Stay in character Keep IC…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "2. Character creation and identity",
+    "url": "/sops/civilian.html#sec-character",
+    "snippet": "Your character is a person who could plausibly live in Los Santos. Names and identities must be believable, and a character's actions shape how the city remembers them. Believable names: Use a realistic first and last name. Celebrity…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "3. Life, death and NLR",
+    "url": "/sops/civilian.html#sec-life",
+    "snippet": "Death is a scene consequence, not a respawn button. Medical staff, injuries and the New Life Rule give every loss weight.",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Injury and treatment",
+    "url": "/sops/civilian.html#sec-injury",
+    "snippet": "Roleplay your injuries honestly. Do not sprint, fight or drive normally after serious trauma; wait for EMS or perform believable self-treatment consistent with the resources you actually have. Do not fake injuries to avoid a scene, and do…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "The New Life Rule (NLR)",
+    "url": "/sops/civilian.html#sec-nlr",
+    "snippet": "NLR in one sentence: After a character dies, they forget the events leading to that death and may not return to the scene or seek revenge for at least 30 minutes. Memory: Your character forgets the people, actions and details that led…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "4. Fear RP and escalation",
+    "url": "/sops/civilian.html#sec-fear",
+    "snippet": "Civilian SOP — 4. Fear RP and escalation",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Fear RP and value of life",
+    "url": "/sops/civilian.html#sec-fear-rp",
+    "snippet": "Fear RP is the requirement to act like someone who wants to keep living. It is not a ban on being brave; it is a ban on ignoring credible danger. Comply when you are held at gunpoint with no realistic escape, when you are outnumbered or…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "The escalation ladder",
+    "url": "/sops/civilian.html#sec-ladder",
+    "snippet": "Violence must be earned by the scene. Move up the ladder only as far as the roleplay requires, and let the other party respond at each step. Step What it looks like Standard 1. Verbal Insults, warnings, demands, negotiations Always try…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "5. Violence and weapons",
+    "url": "/sops/civilian.html#sec-violence",
+    "snippet": "Identify targets: Before firing, you must know who you are shooting and why. Shooting at movement, headlights or a voice you do not recognise is random deathmatch. No drive-by spawn killing: Drive-bys need prior roleplay, identifiable…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "6. Vehicles and driving",
+    "url": "/sops/civilian.html#sec-vehicles",
+    "snippet": "No VDM: Never use a vehicle as a weapon against players or their cars without prior roleplay and a clear threat. Ramming a car because it is in your way is vehicle deathmatch. Realistic driving: Match speed and handling to the vehicle and…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "7. Crime tiers and hostages",
+    "url": "/sops/civilian.html#sec-crime",
+    "snippet": "Crime must create story, risk and follow-up. The tier system sets the planning and approval expected for different crimes. Tiers are minimums — staff may ask for more when a scene affects a large part of the city. Tier Examples Crew…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Hostage and kidnapping standards",
+    "url": "/sops/civilian.html#sec-hostages",
+    "snippet": "Real players only Hostages must be real players in the scene. Never use an AFK friend, an alt or an NPC as a fake hostage. Reasonable demands Demands must be achievable and proportional: money, a vehicle, a release or safe passage. No…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "8. Emergency services and justice",
+    "url": "/sops/civilian.html#sec-services",
+    "snippet": "Respect EMS neutrality: Medical staff treat everyone. Do not attack, rob, kidnap or obstruct EMS for the way they treat a patient unless the scene has a specific, serious reason. Respect LEO roleplay: Police are RP partners, not obstacles…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "9. OOC conduct and scene integrity",
+    "url": "/sops/civilian.html#sec-ooc",
+    "snippet": "Voice professionalism: No slurring, screaming, soundboards, ear-rape or music over voice unless the scene clearly calls for it. Keep background noise manageable. No OOC in scenes: Do not talk about tickets, rules, reports or the player…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "10. Reporting and discipline",
+    "url": "/sops/civilian.html#sec-reporting",
+    "snippet": "Finish the scene in character Do not stop roleplay to argue. Note the time, location and the IDs involved. Save the evidence Clips should include at least 30 seconds before the issue and the outcome. Do not edit the clip to mislead. Open a…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Quick reference",
+    "url": "/sops/civilian.html#sec-quick-reference",
+    "snippet": "Rule In one line Standard Fear RP Comply with credible threats you cannot beat; give at least 5 seconds before force. Must NLR Forget the death, avoid the scene and do not seek revenge for 30 minutes. Must Escalation Verbal → physical →…",
+    "category": "SOPs",
+    "page": "Civilian SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "Gang & Organized Crime SOP",
+    "url": "/sops/gang.html",
+    "snippet": "Home / SOPs / Gang SOP 02 · Gang & Organized Crime Version 2.0 Effective 28 Dec 2026 Gang & Organized Crime SOP How official gangs and unofficial crews build power, settle conflict and stay part of the story. This SOP covers gang status…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": false
+  },
+  {
+    "title": "1. Gang status and leadership",
+    "url": "/sops/gang.html#sec-status",
+    "snippet": "IRP recognises a set of official gangs. Official status is a privilege that comes with a public roster, a designated chain of command and a responsibility to create roleplay for the whole city. Official gang Identity Typical focus Lost MC…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "2. Territory and presence",
+    "url": "/sops/gang.html#sec-territory",
+    "snippet": "Territory is narrative, not a force field. A gang builds influence by being present, running business, protecting residents and making its name mean something — not by shooting everyone who walks down the street. Claiming turf: Gangs mark…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "3. The conflict ladder",
+    "url": "/sops/gang.html#sec-conflict",
+    "snippet": "Gang conflict must have a reason, a trail of escalation and a way to end. Before violence, ask: would these characters realistically fight to the death over this? Stage Examples Standard 1. Tension Disrespect, territory friction, business…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "4. Violence and shootout rules",
+    "url": "/sops/gang.html#sec-violence",
+    "snippet": "No KOS: Declared war is not a license to kill on sight. There must still be a scene, demands and an opportunity to react. If a rival walks into a meeting unaware, the scene starts with recognition and words before weapons. Drive-bys…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "5. Drugs, weapons and heists",
+    "url": "/sops/gang.html#sec-crime",
+    "snippet": "Gang & Organized Crime SOP — 5. Drugs, weapons and heists",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Drugs and contraband",
+    "url": "/sops/gang.html#sec-drugs",
+    "snippet": "Supply chain: Drug manufacturing and trafficking are long-form business. Do not carry unrealistic amounts of product or treat every street corner as a market stall. Street dealing: Keep deals discreet and roleplayed. Approaching every…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "Robberies and heists",
+    "url": "/sops/gang.html#sec-heists",
+    "snippet": "Robbery tiers from the Civilian SOP apply in full. For gang-run commercial and major crimes, the following additional standards apply: Crew lead: Every Tier 2 or Tier 3 scene has one designated lead who sets demands, controls the crew's…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "6. Alliances, truces and betrayals",
+    "url": "/sops/gang.html#sec-alliances",
+    "snippet": "Alliances: Alliances must be agreed IC between leads and recorded with staff so rosters and claims stay accurate. A letter, meeting or recorded deal helps if a dispute arises. Alliance limits: Alliances should have a purpose and an expiry…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "7. Police, EMS and prison",
+    "url": "/sops/gang.html#sec-police",
+    "snippet": "No cop baiting: Do not commit crimes with no plan just to pull police into a chase. Let police stumble onto your scenes naturally or create a story that needs them. Respect Fear RP: Surrounded by police with guns drawn is a credible…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "8. Internal discipline and gang reviews",
+    "url": "/sops/gang.html#sec-discipline",
+    "snippet": "Gang leads are expected to keep their own house in order. Staff hold the lead accountable before sanctioning the whole gang. Lead review The lead reviews clips and reports from members and staff. Minor issues are handled internally with…",
+    "category": "SOPs",
+    "page": "Gang & Organized Crime SOP",
+    "section": "Section"
+  },
+  {
+    "title": "SOP Library",
+    "url": "/sops/",
+    "snippet": "Home / SOPs Standard Operating Procedures Version 2.0 Public rulebook SOP Library The complete Standard Operating Procedures for Illicit Roleplay. Every standard is public, versioned and written so players and staff can hold each other to…",
+    "category": "SOPs",
+    "page": "SOP Library",
+    "section": false
+  },
+  {
+    "title": "Choose your SOP",
+    "url": "/sops/#sop-library",
+    "snippet": "SOP 01 Civilian SOP IC conduct, character rules, Fear RP, NLR, escalation, robbery tiers, hostages and reporting. SOP 02 Gang SOP Official gangs, territory, conflict ladder, drive-bys, heists, drugs, alliances and gang discipline. SOP 03…",
+    "category": "SOPs",
+    "page": "SOP Library",
+    "section": "Section"
+  },
+  {
+    "title": "Which SOP applies to a scene?",
+    "url": "/sops/#which-sop",
+    "snippet": "SOPs overlap on purpose. A civilian rule still applies when a gang member is driving to a heist, and a LEO standard still applies during a gang war. Where more than one SOP applies, the stricter standard wins. Role or situation Primary SOP…",
+    "category": "SOPs",
+    "page": "SOP Library",
+    "section": "Section"
+  },
+  {
+    "title": "How to read the SOPs",
+    "url": "/sops/#how-to-read",
+    "snippet": "Each SOP uses the same three words deliberately. They mirror how staff assess evidence in a ticket, so knowing them makes outcomes predictable. Word Meaning If you break it Must A hard requirement. Breaking it is a rule violation…",
+    "category": "SOPs",
+    "page": "SOP Library",
+    "section": "Section"
+  },
+  {
+    "title": "The golden rule",
+    "url": "/sops/#golden-rule",
+    "snippet": "Finish the scene IC. If something is wrong, report after via Discord tickets with evidence. Never stop roleplay to argue about a rule. Never break character to threaten a ticket. Finish the scene, preserve the recording, then let staff…",
+    "category": "SOPs",
+    "page": "SOP Library",
+    "section": "Section"
+  },
+  {
+    "title": "Versioning and updates",
+    "url": "/sops/#updates",
+    "snippet": "SOPs are reviewed quarterly and whenever a major system or policy changes. Each SOP carries a version and effective date. Material changes are announced through the Changelog and Announcements , and the online pages are always the…",
+    "category": "SOPs",
+    "page": "SOP Library",
+    "section": "Section"
+  },
+  {
+    "title": "LEO & EMS SOP",
+    "url": "/sops/leo-ems.html",
+    "snippet": "Home / SOPs / LEO & EMS SOP 03 · LEO & EMS Version 2.0 Effective 28 Dec 2026 LEO & EMS SOP How police and emergency medical staff protect the city with professionalism, restraint and accountability. This SOP covers use of force, stops…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": false
+  },
+  {
+    "title": "1. Core principles",
+    "url": "/sops/leo-ems.html#sec-principles",
+    "snippet": "Scene first Your job is to create a great scene, not to force an outcome. Slow down, talk, investigate and let roleplay breathe. Proportionality Use only the force the threat actually requires. Escalate gradually and de-escalate as soon as…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "2. Use-of-force continuum",
+    "url": "/sops/leo-ems.html#sec-force",
+    "snippet": "Force is judged by what a reasonable officer knew at the time. Start as low on the continuum as the scene allows and move only as far as the threat requires. Level Force When it is justified Reporting 1 Presence and verbal Always the…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Deadly force rules",
+    "url": "/sops/leo-ems.html#sec-force-rules",
+    "snippet": "Shoot only when you can identify a specific, immediate lethal threat. Do not shoot at shadows, fleeing suspects or vehicles with no immediate threat. Shooting at vehicles: Only when the vehicle is being used as a lethal weapon and there is…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "3. Stops, searches and arrests",
+    "url": "/sops/leo-ems.html#sec-stops",
+    "snippet": "Reasonable suspicion: A vehicle stop or pedestrian stop must be based on an observed violation or specific, articulable facts. \"Looking suspicious\" or a random hunch is not enough. Probable cause: Searches after arrest, warrantless vehicle…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "4. Pursuits and vehicle tactics",
+    "url": "/sops/leo-ems.html#sec-pursuits",
+    "snippet": "Pursuits are exciting but dangerous. They are authorised only when the suspect has committed a serious offence or poses an ongoing danger — not for every traffic stop. Pursuit criteria Violent felony, confirmed serious crime, or immediate…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "5. Evidence and investigations",
+    "url": "/sops/leo-ems.html#sec-investigations",
+    "snippet": "Chain of custody: Record what was seized, from whom, when and where. Physical evidence must be logged in the MDT evidence system before it leaves your character's possession. Reports: Write clear, factual reports with times, locations…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "6. Warrants and raids",
+    "url": "/sops/leo-ems.html#sec-warrants",
+    "snippet": "Build the case Collect reports, evidence, witness statements and MDT records that show probable cause. Apply for the warrant Submit the application to the MDT or supervisor with the specific location, person, items sought and supporting…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "7. Detention, jail and transport",
+    "url": "/sops/leo-ems.html#sec-detention",
+    "snippet": "Safety first: Search and secure arrested persons before transport. Provide medical care for injuries before booking. Dignity: Do not abuse, humiliate or torture detainees. No \"jail beatings\" as a casual pastime. Booking: Record charges…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "8. EMS standards and triage",
+    "url": "/sops/leo-ems.html#sec-ems",
+    "snippet": "EMS are neutral healers, not fighters. Your job is to stabilise, transport and create medical roleplay that lets scenes continue instead of ending them prematurely. Neutrality Treat every patient the same, regardless of gang or record…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Triage categories",
+    "url": "/sops/leo-ems.html#sec-triage",
+    "snippet": "Category Criteria Priority Red · Immediate Airway, breathing or circulation threat; severe bleeding; gunshot wounds to chest or abdomen; unresponsive but salvageable Treat first. Transport immediately after stabilisation. Yellow · Delayed…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "9. Reports, bodycam and accountability",
+    "url": "/sops/leo-ems.html#sec-accountability",
+    "snippet": "Every shift: Log on and off duty, and file reports for arrests, use of force, pursuits, Raids and significant EMS calls before ending your shift. Timely reporting: Use-of-force and pursuit reports are due before you go off duty. Basic…",
+    "category": "SOPs",
+    "page": "LEO & EMS SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Staff & Admin SOP",
+    "url": "/sops/staff-admin.html",
+    "snippet": "Home / SOPs / Staff & Admin SOP 04 · Staff & Admin Version 2.0 Effective 28 Dec 2026 Staff & Admin SOP How IRP staff carry out their duties with neutrality, consistency and evidence. This SOP covers the staff code, rank authority, tickets…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": false
+  },
+  {
+    "title": "1. Staff code of conduct",
+    "url": "/sops/staff-admin.html#sec-code",
+    "snippet": "Neutrality Treat friends, donors, gang leads and strangers the same. No favorites, no personal grudges, no \"my friend gets a warning\". Evidence over narrative Decisions are based on clips, logs and timestamps — not volume, popularity or…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "2. Ranks and authority",
+    "url": "/sops/staff-admin.html#sec-ranks",
+    "snippet": "Rank titles may be adjusted as the team grows, but authority follows four tiers. Higher tiers review the work of lower tiers and can overturn decisions that are clearly inconsistent with the SOPs. Tier Role Can do Cannot do alone 1 Support…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "3. Ticket workflow",
+    "url": "/sops/staff-admin.html#sec-tickets",
+    "snippet": "Support runs through Discord tickets. Players should open the correct ticket type in the support channel; staff should move mis-filed tickets rather than closing them without a reply. Triage and acknowledge Classify the ticket by priority…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "4. Evidence standards",
+    "url": "/sops/staff-admin.html#sec-evidence",
+    "snippet": "Burden of proof: Staff decide on the balance of probabilities — is it more likely than not that the conduct happened? Serious sanctions should meet a higher bar of clear and convincing evidence. Clips: Video should include at least 30…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "5. Live intervention",
+    "url": "/sops/staff-admin.html#sec-live",
+    "snippet": "The default is to preserve the scene and review afterward. Staff should only intervene live when waiting would cause serious harm. Allowed live intervention Preferred alternative Active exploitation, cheats or duping that is damaging the…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "6. Discipline ladder",
+    "url": "/sops/staff-admin.html#sec-discipline",
+    "snippet": "Use the lowest step that fits the violation and the player's history. Severity overrides the ladder — serious conduct can jump straight to removal. Step Sanction Active for Typical use 0 Coaching / verbal warning Logged, not counted as a…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Severity overrides",
+    "url": "/sops/staff-admin.html#sec-overrides",
+    "snippet": "The following can result in immediate removal from the community, regardless of prior history. Administrators or Leads must review the evidence before a permanent ban is finalised. Zero tolerance Cheating, exploiting, duping, doxxing…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "7. Appeals and staff reports",
+    "url": "/sops/staff-admin.html#sec-appeals",
+    "snippet": "Staff & Admin SOP — 7. Appeals and staff reports",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "Appealing a sanction",
+    "url": "/sops/staff-admin.html#sec-appeal-process",
+    "snippet": "Open a ticket titled Appeal — [your name or case ID] within 7 days of the decision for bans, or 48 hours for warnings and strikes. State the case ID and one or more grounds: new evidence, procedural error, misidentification, or a sanction…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "Reporting a staff member",
+    "url": "/sops/staff-admin.html#sec-staff-report",
+    "snippet": "Open a ticket tagged Staff Report in the support channel and request a member of the Lead team. Include the staff member's name, the case ID, what happened and any evidence. The reported staff member is recused from the case, and the…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Subsection"
+  },
+  {
+    "title": "8. Reimbursements",
+    "url": "/sops/staff-admin.html#sec-reimburse",
+    "snippet": "Refunds compensate losses caused by server or staff error. They never pay for losses that are simply part of roleplay. Approved for review Never reimbursed Loss caused by a verified bug, script error or crash Items lost in a legitimate…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "9. Events and announcements",
+    "url": "/sops/staff-admin.html#sec-events",
+    "snippet": "Event request: Submit a ticket with the story premise, date and time, duration, location, expected attendance, roles needed, rules for participants and any rewards. Server-wide events need at least 7 days notice; faction events need at…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "10. Discord moderation",
+    "url": "/sops/staff-admin.html#sec-discord",
+    "snippet": "Support first: Reports belong in tickets, not general chat. If a conversation becomes a report, move it to a ticket and keep the public channel clean. Map Discord behaviour to the in-game ladder: Minor disruption gets a warning; repeated…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
+  },
+  {
+    "title": "11. Tools, security and change control",
+    "url": "/sops/staff-admin.html#sec-security",
+    "snippet": "2FA and least privilege: Staff accounts use two-factor authentication and only the permissions needed for their rank. Sharing accounts is prohibited. Audits: Admin actions, refunds and bans are logged and reviewed quarterly. Unexplained…",
+    "category": "SOPs",
+    "page": "Staff & Admin SOP",
+    "section": "Section"
   },
   {
     "title": "Status",
     "url": "/status/",
-    "snippet": "IRP Announcements Illicit Roleplay IRP \u2022 Serious RP SOPs SOP Library \u2022 all SOPs Civilian SOP \u2022 IC conduct Gang SOP \u2022 escalation LEO / EMS SOP \u2022 professionalism Staff / Admin SOP \u2022 tickets Docs Applications Community Handbook \u2022 rules and rep",
-    "category": "Status"
+    "snippet": "Home / Status Status Live server availability, player count and community services. FiveM",
+    "category": "Resources",
+    "page": "Status",
+    "section": false
+  },
+  {
+    "title": "Illicit Roleplay (IRP)",
+    "url": "/status/#illicit-roleplay-irp",
+    "snippet": "Checking… Fetching live status… Apply to Join Cfx.re Platform Status ↗ Discord",
+    "category": "Resources",
+    "page": "Status",
+    "section": "Section"
+  },
+  {
+    "title": "Community",
+    "url": "/status/#community",
+    "snippet": "Checking… Fetching live counts… Join Discord Updates",
+    "category": "Resources",
+    "page": "Status",
+    "section": "Section"
+  },
+  {
+    "title": "Last refreshed",
+    "url": "/status/#last-refreshed",
+    "snippet": "— If the server is restarting, status may briefly show offline. Live data is read from our status API; if it is unreachable the page shows the last published status note. Read the Changelog Announcements Open a Support Ticket",
+    "category": "Resources",
+    "page": "Status",
+    "section": "Section"
+  },
+  {
+    "title": "Applications portal added",
+    "url": "/changelog/",
+    "snippet": "2026-02-13 · Website — Added Join and Whitelist applications with structured questionnaires. Applicants generate a formatted submission and submit via Discord support tickets. Added Announcements page for official updates.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Global search and status banner",
+    "url": "/changelog/",
+    "snippet": "2026-02-13 · Website — Global search across docs, SOPs, handbook, downloads, changelog. Sticky status banner reads status.json and shows quick actions. Changelog and support are one click away from every page.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Production website and SOP suite deployed",
+    "url": "/changelog/",
+    "snippet": "2026-02-12 · Core — Launched the official IRP website on GitHub Pages with modern responsive UI. Published full SOP pack plus downloads and handbook. Discord-first support workflow integrated across the site.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Optimized target and HUD upgrades",
+    "url": "/changelog/",
+    "snippet": "2026-02-12 · UI — Target and interaction UI patterns improved for clarity and performance. HUD UX improved with compass replacement for better readability.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Dispatch and MDT integration foundation",
+    "url": "/changelog/",
+    "snippet": "2026-02-12 · Police — Prepared workflow between dispatch, MDT, and police job for RP continuity. Cleaned event flow to reduce desync and improve reliability.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Chopshop and package gameplay improvements",
+    "url": "/changelog/",
+    "snippet": "2026-02-12 · Economy — Updated chopshop flow to support solo-friendly progression and better part handling. Expanded package and vehicle robbery loops for organic crime roleplay.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Anti-exploit and admin response baseline",
+    "url": "/changelog/",
+    "snippet": "2026-02-12 · Security — Introduced production-minded detection and admin response concepts. Focus on low-impact checks, logging, and staff visibility.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Taxi exploitation hardening plan",
+    "url": "/changelog/",
+    "snippet": "2026-02-12 · Jobs — Added route adherence checks and recovery logic for AI fare jobs. Improved passenger behavior and reduced common door and exit glitches.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Sit system remake",
+    "url": "/changelog/",
+    "snippet": "2026-02-10 · Gameplay — Rebuilt seat interactions using qb-target with drawtext fallback. Animation handling aligned with rpemotes style for consistency.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "Scrap thief enhancements and AI security behavior",
+    "url": "/changelog/",
+    "snippet": "2026-02-10 · Crime — Improved proximity-based security spawns to keep performance stable. Standardized dispatch behavior and tuned interaction windows.",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
+  },
+  {
+    "title": "IRP website upgraded",
+    "url": "/announcements/",
+    "snippet": "2026-02-13 · Website — Global search, status banner, expanded docs, and a full SOP suite are live. check Changelog for recent changes.",
+    "category": "Updates",
+    "page": "Announcements",
+    "section": "Announcement"
+  },
+  {
+    "title": "Discord-first support workflow",
+    "url": "/announcements/",
+    "snippet": "2026-02-12 · Operations — Reports and tickets should be opened through Discord support. Finish scenes IC first, then submit evidence through the correct ticket option.",
+    "category": "Updates",
+    "page": "Announcements",
+    "section": "Announcement"
   }
 ]
