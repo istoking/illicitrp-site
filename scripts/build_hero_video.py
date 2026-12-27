@@ -18,7 +18,7 @@ from PIL import Image, ImageEnhance, ImageFilter
 import imageio_ffmpeg
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "assets" / "img" / "hero-art.png"
+SOURCE = ROOT / "assets" / "img" / "hero-photoreal.jpg"
 OUT_VIDEO = ROOT / "assets" / "video" / "hero-loop.mp4"
 OUT_POSTER = ROOT / "assets" / "img" / "hero-poster.jpg"
 
@@ -67,11 +67,8 @@ def make_overlays():
     vignette = np.clip(1.0 - np.clip((r - 0.45) / 0.85, 0, 1) ** 1.6 * 0.82, 0, 1)
     vignette = vignette[..., None]
 
-    # Readability gradients: darker at the bottom and left (text side).
-    vgrad = np.clip((yy - H * 0.42) / (H * 0.58), 0, 1) ** 1.5
-    hgrad = np.clip(1.0 - xx / (W * 0.56), 0, 1) ** 1.4
-    dark = 1.0 - (0.56 * vgrad + 0.40 * hgrad * (0.30 + 0.70 * vgrad))[..., None]
-    return (vignette * dark).astype(np.float32)
+    # The page applies its own gradients behind the copy.
+    return (0.65 + 0.35 * vignette).astype(np.float32)
 
 
 def crop_frame(src: Image.Image, box, grain: np.ndarray, overlay: np.ndarray, idx: int) -> np.ndarray:

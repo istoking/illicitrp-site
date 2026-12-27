@@ -1138,7 +1138,7 @@
   {
     "title": "Illicit Roleplay",
     "url": "/",
-    "snippet": "Now recruiting FiveM / Serious Roleplay / Est. 2026 Illicit Roleplay A city built for long-form stories , not quick wins. Real consequences, earned escalation, and a rulebook that lives in the open. Choose your lane — civilian, underworld…",
+    "snippet": "Coming soon — in development FiveM / Serious Roleplay / Pre-launch Illicit Roleplay A city built for long-form stories , not quick wins. Real consequences, earned escalation, and a rulebook that lives in the open. The server is not live…",
     "category": "Home",
     "page": "Illicit Roleplay",
     "section": false
@@ -1282,15 +1282,23 @@
   {
     "title": "Staff / Admin SOP",
     "url": "/#staff-admin-sop",
-    "snippet": "Ticket workflow, evidence standards, graduated enforcement, appeals, and the line between IC and OOC authority. Staff only Enforcement ↗ SOP Library Download Full Pack All Downloads PDF + DOCX available Recruitment / Open",
+    "snippet": "Ticket workflow, evidence standards, graduated enforcement, appeals, and the line between IC and OOC authority. Staff only Enforcement ↗ SOP Library Download Full Pack All Downloads PDF + DOCX available Recruitment / Pre-Launch",
     "category": "Home",
     "page": "Illicit Roleplay",
     "section": "Subsection"
   },
   {
-    "title": "Your story starts tonight.",
+    "title": "Your story starts soon.",
     "url": "/#join-title",
-    "snippet": "Whitelist applications are reviewed by real staff, not bots. Tell us how you think, how you lose, and what kind of story you want to build. If that sounds like you, the city is waiting. Start Whitelist Application All Applications 01 Apply…",
+    "snippet": "The server is not live yet. Pre-launch waitlist applications are reviewed by real staff, not bots — tell us how you think, how you lose, and what kind of story you want to build. Waitlist members hear first when the city opens. Join the…",
+    "category": "Home",
+    "page": "Illicit Roleplay",
+    "section": "Section"
+  },
+  {
+    "title": "Straight answers, before launch.",
+    "url": "/#faq-title",
+    "snippet": "No hype, no invented player counts. Here is exactly where IRP stands today. Is the server live yet? No. IRP is in active development and is not yet online. The SOPs, handbook and waitlist are live so the standard is set before anyone…",
     "category": "Home",
     "page": "Illicit Roleplay",
     "section": "Section"
@@ -1870,6 +1878,14 @@
     "category": "Resources",
     "page": "Status",
     "section": "Section"
+  },
+  {
+    "title": "Cinematic redesign, full-site search and expanded SOPs",
+    "url": "/changelog/",
+    "snippet": "2026-12-28 · Website — New NIGHT SHIFT visual identity with original hero artwork, looping hero video and role artwork. Dedicated search page at /search/ indexing 246 sections across SOPs, docs, handbook, applications, updates and resources. Expanded SOP…",
+    "category": "Updates",
+    "page": "Changelog",
+    "section": "Changelog entry"
   },
   {
     "title": "Applications portal added",

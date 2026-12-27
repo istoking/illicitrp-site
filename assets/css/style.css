@@ -906,7 +906,9 @@ select option, select optgroup{background:#0d0d12; color:#fff}
 @media (max-width:680px){
   .container,.section-inner,.hero-cine-inner,.hero-foot{padding-left:20px; padding-right:20px}
   .hero-cine{min-height:auto}
-  .hero-cine-inner{padding-top:96px; padding-bottom:34px}
+  .hero-cine-bg{height:72vw}
+  .hero-cine::before{background:linear-gradient(180deg, transparent 38vw, #050507 72vw)}
+  .hero-cine-inner{padding-top:60vw; padding-bottom:34px}
   .hero-title{font-size:clamp(74px, 21vw, 132px); margin-top:20px}
   .hero-title .line-2{-webkit-text-stroke-width:1.5px}
   .hero-lead{font-size:15px; margin-top:20px}
