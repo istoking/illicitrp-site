@@ -1,11 +1,11 @@
 {
   "server_name": "Illicit Roleplay (IRP)",
-  "environment": "Pre-launch",
-  "status": "development",
-  "message": "IRP is in active development and not yet online. Launch date to be announced.",
+  "environment": "Live",
+  "status": "live",
+  "message": "IRP is live. Join via Discord, complete the whitelist, and connect with FiveM.",
   "players": null,
   "max_players": null,
-  "last_updated_utc": "2026-02-14T04:09:43Z",
+  "last_updated_utc": "2026-12-28T00:00:00Z",
   "worker": {
     "base": "https://api.illicitrp.com"
   },

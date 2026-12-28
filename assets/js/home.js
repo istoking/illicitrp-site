@@ -62,7 +62,7 @@
   }
 
   function loadStatus(){
-    // Hero status is static pre-launch copy; only fetch when the live-status elements exist.
+    // Only fetch when the live-status elements exist; status.json is the fallback.
     if(!qs('#heroStatusText')) return;
     fetch('/status.json', { cache: 'no-store' })
       .then(function(r){ return r.json(); })
