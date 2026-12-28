@@ -75,20 +75,39 @@
 
         var base = cfg.worker && cfg.worker.base ? String(cfg.worker.base).replace(/\/+$/, '') : '';
         if(!base) return null;
-        return fetch(base + '/status', { cache: 'no-store' })
-          .then(function(r){ return r.ok ? r.json() : null; })
-          .then(function(w){
-            if(!w) return;
-            var f = w.fivem || {};
-            if(f.online){
-              var pop = (typeof f.players === 'number' && typeof f.maxPlayers === 'number')
-                ? (f.players + ' / ' + f.maxPlayers + ' in city')
-                : 'Live from worker';
-              setHeroStatus('live', 'Live', pop);
-            }else if(typeof f.online === 'boolean'){
+        function fetchWorker(){
+          return fetch(base + '/status', { cache: 'no-store' })
+            .then(function(r){ return r.ok ? r.json() : null; });
+        }
+        function applyWorker(w){
+          if(!w) return;
+          var f = w.fivem || {};
+          if(f.online){
+            var pop = (typeof f.players === 'number' && typeof f.maxPlayers === 'number')
+              ? (f.players + ' / ' + f.maxPlayers + ' in city')
+              : 'Live from worker';
+            setHeroStatus('live', 'Live', pop);
+            return w;
+          } else if(typeof f.online === 'boolean'){
+            // Confirm once before flipping to Offline: a transient listing
+            // failure must not override the status.json Live fallback.
+            return fetchWorker().then(function(w2){
+              if(w2 && w2.fivem && w2.fivem.online){
+                var pop2 = (typeof w2.fivem.players === 'number' && typeof w2.fivem.maxPlayers === 'number')
+                  ? (w2.fivem.players + ' / ' + w2.fivem.maxPlayers + ' in city') : 'Live from worker';
+                setHeroStatus('live', 'Live', pop2);
+                return w2;
+              }
               setHeroStatus('offline', 'Offline', 'Follow Discord for restart windows');
-            }
-            if(w.discord && typeof w.discord.online === 'number'){
+              return w;
+            });
+          }
+          return w;
+        }
+        return fetchWorker()
+          .then(function(w){ return applyWorker(w); })
+          .then(function(w){
+            if(w && w.discord && typeof w.discord.online === 'number'){
               var sub = qs('#heroStatusSub');
               if(sub) sub.textContent += ' · Discord ' + w.discord.online + ' online';
             }

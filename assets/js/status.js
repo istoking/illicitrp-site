@@ -29,7 +29,8 @@
   async function load(){
     window.__irpStatusUpdatedAt = null;
     var fivemCard = qs('#svc-fivem');
-    var fivemMeta = fivemCard ? qs('.muted', fivemCard) : null;
+    var fivemMeta = qs('#fivem-desc') || (fivemCard ? qs('.muted', fivemCard) : null);
+    var fivemPlayers = qs('#fivem-players');
     var discordMeta = qs('#discord-meta');
 
     // 1) Load local status.json (optional + used as fallback)
@@ -52,14 +53,15 @@
         if(fivemMeta) fivemMeta.textContent = base.message || 'The server is under maintenance.';
       } else if(base.status === 'live'){
         setPill('fivem', 'ok', 'Online');
-        if(base.players !== null && base.players !== undefined){
-          renderLine(null, base.players, base.max_players);
+        if(base.players !== null && base.players !== undefined && base.max_players !== null && base.max_players !== undefined){
+          renderLine(null, base.players, base.max_players, base.message);
         } else if(fivemMeta){
           fivemMeta.textContent = base.message || 'The server is currently live.';
         }
+        if(fivemPlayers && !fivemPlayers.textContent.includes('/')) fivemPlayers.textContent = 'Live';
       } else if(base.players !== null && base.players !== undefined){
         setPill('fivem', 'warn', 'Unknown');
-        renderLine(null, base.players, base.max_players);
+        renderLine(null, base.players, base.max_players, base.message);
       } else {
         setPill('fivem', 'warn', 'Unknown');
         if(fivemMeta) fivemMeta.textContent = base.message || 'Live status is temporarily unavailable.';
@@ -76,39 +78,62 @@
     var fivemCfg = base && base.fivem ? base.fivem : null;
     var workerBase = base && base.worker && base.worker.base ? String(base.worker.base).replace(/\/$/, '') : null;
 
-    // Helper to render a nice line
-    function renderLine(hostname, players, maxPlayers){
+    // Player count sits next to the server name; the description wraps below it.
+    function renderLine(hostname, players, maxPlayers, details){
+      if(fivemPlayers){
+        if(players!==null && players!==undefined && maxPlayers!==null && maxPlayers!==undefined){
+          fivemPlayers.textContent = players + ' / ' + maxPlayers + ' players';
+          fivemPlayers.classList.add('is-live');
+          fivemPlayers.classList.remove('is-offline');
+        } else {
+          fivemPlayers.textContent = 'Player count unavailable';
+          fivemPlayers.classList.remove('is-live', 'is-offline');
+        }
+      }
       if(!fivemMeta) return;
-
-      // Ensure the long details line always stays inside the card and scrolls horizontally when needed
       if(!fivemMeta.classList.contains('status-details')){
         fivemMeta.classList.add('status-details');
       }
-
-      var parts = [];
-      var cleanHost = stripFiveMCodes(hostname);
-      if(cleanHost) parts.push(cleanHost);
-
-      if(players!==null && players!==undefined && maxPlayers!==null && maxPlayers!==undefined){
-        parts.push(players + ' / ' + maxPlayers + ' players');
+      var desc = stripFiveMCodes(details || hostname);
+      fivemMeta.textContent = desc || 'Status is updated from status.json when available.';
+    }
+    function renderOffline(){
+      if(fivemPlayers){
+        fivemPlayers.textContent = 'Offline';
+        fivemPlayers.classList.add('is-offline');
+        fivemPlayers.classList.remove('is-live');
       }
-
-      fivemMeta.textContent = parts.length ? parts.join(' • ') : 'Status is updated from status.json when available.';
+      if(fivemMeta) fivemMeta.textContent = 'The server is currently offline. Join the Discord for restart windows.';
     }
 
     // Attempt live fetch
     // Prefer Worker API if configured (it can return both FiveM + Discord counts)
     if(workerBase){
       try{
-        var w = await fetchJson(workerBase + '/status');
+        // One retry: a single transient listing failure must not flip to Offline.
+        var w = null;
+        try { w = await fetchJson(workerBase + '/status'); }
+        catch(e1){ await new Promise(function(r){ setTimeout(r, 1500); }); w = await fetchJson(workerBase + '/status'); }
 
         // FiveM block
         if(w && w.fivem && w.fivem.online){
           setPill('fivem', 'ok', 'Online');
-          renderLine(w.fivem.name, w.fivem.players, w.fivem.maxPlayers);
+          renderLine(w.fivem.name, w.fivem.players, w.fivem.maxPlayers, w.fivem.details);
+        } else if(w && w.fivem && w.fivem.online === false){
+          // Confirm with a second read before declaring Offline.
+          await new Promise(function(r){ setTimeout(r, 1500); });
+          var w2 = await fetchJson(workerBase + '/status').catch(function(){ return null; });
+          if(w2 && w2.fivem && w2.fivem.online){
+            setPill('fivem', 'ok', 'Online');
+            renderLine(w2.fivem.name, w2.fivem.players, w2.fivem.maxPlayers, w2.fivem.details);
+            w = w2;
+          } else {
+            setPill('fivem', 'bad', 'Offline');
+            renderOffline();
+          }
         } else {
           setPill('fivem', 'bad', 'Offline');
-          renderLine(null, null, null);
+          renderOffline();
         }
 
         // Discord block
@@ -138,7 +163,7 @@
       try{
         if(fivemCfg.cfx_join){
           // Cfx.re server single endpoint
-          var data = await fetchJson('https://servers-frontend.fivem.net/api/servers/single/' + encodeURIComponent(fivemCfg.cfx_join));
+          var data = await fetchJson('https://frontend.cfx-services.net/api/servers/single/' + encodeURIComponent(fivemCfg.cfx_join));
           var d = data && data.Data ? data.Data : null;
           var hostname = d && d.hostname ? d.hostname : null;
           var players = d && typeof d.clients === 'number' ? d.clients : null;

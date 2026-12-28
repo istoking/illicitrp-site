@@ -833,11 +833,19 @@ select option, select optgroup{background:#0d0d12; color:#fff}
 .status-pill.ok + .pill, .pill.ok{border-color:rgba(76,217,123,.45); color:var(--ok); background:rgba(76,217,123,.08)}
 .pill.warn{border-color:rgba(255,200,87,.45); color:var(--warn); background:rgba(255,200,87,.08)}
 .pill.bad{border-color:rgba(255,92,92,.45); color:var(--bad); background:rgba(255,92,92,.08)}
-#svc-fivem .muted{display:block; max-width:100%; overflow-x:auto; overflow-y:hidden; white-space:nowrap; padding-bottom:6px; scrollbar-width:thin}
+.fivem-title-row{display:flex; align-items:baseline; flex-wrap:wrap; gap:10px}
+.fivem-players{
+  font-family:var(--mono); font-size:12px; letter-spacing:.06em; white-space:nowrap;
+  padding:4px 10px; border-radius:999px; border:1px solid var(--line-strong);
+  color:var(--bone); background:rgba(255,255,255,.04);
+}
+.fivem-players.is-live{border-color:rgba(76,217,123,.45); color:var(--ok); background:rgba(76,217,123,.08)}
+.fivem-players.is-offline{border-color:rgba(255,92,92,.4); color:var(--bad); background:rgba(255,92,92,.08)}
 .status-details{
-  display:block; max-width:100%; margin:12px 0 0 !important; padding:12px 14px !important;
+  display:block; max-width:100%; margin:12px 0 0 !important; padding:14px 16px !important;
   border:1px solid var(--line); border-radius:5px; background:rgba(0,0,0,.3);
-  overflow-x:auto; white-space:nowrap; font-family:var(--mono); font-size:11px; color:var(--muted);
+  overflow:visible; white-space:normal; overflow-wrap:break-word; font-family:inherit;
+  font-size:14px; line-height:1.75; color:var(--muted);
 }
 
 /* =========================================================
