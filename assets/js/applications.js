@@ -107,6 +107,7 @@
       try{ j = await r.json(); }catch(_){}
       if(r.ok && j && j.ok && /^[a-f0-9]{32}$/.test(j.code)){
         showMsg(msgEl,true,'One last step: verify in Discord',
+          (payload.type === 'job' ? 'Character: ' + payload.character_name + '. Spelling must match exactly. Uppercase and lowercase both work. With multiple characters, confirm this name in Discord. ' : '') +
           'Use /verify-application in the Illicit Roleplay server and paste this private code into the code option within 24 hours. Allow a minute for the bot to receive your application. Never post the code in chat or share it with staff.');
         var field=document.createElement('input');
         field.readOnly=true;
@@ -151,6 +152,8 @@
     var form = document.getElementById('appJobForm');
     if(!form) return;
     var msgEl = document.getElementById('appJobMsg');
+    var character = form.elements.namedItem('character_name');
+    if(character) character.addEventListener('input', function(){ character.setCustomValidity(''); });
 
     form.addEventListener('submit', function(e){
       e.preventDefault();
@@ -158,6 +161,13 @@
       if(!enforceMinLengths(form)) return;
 
       var data = formToObject(form);
+      if(!/^[\p{L}\p{M}.’'-]+(?: [\p{L}\p{M}.’'-]+)+$/u.test(data.character_name || '')){
+        if(character){
+          character.setCustomValidity('Enter the exact first and last name with a space between them.');
+          character.reportValidity();
+        }else showMsg(msgEl,false,'Refresh this page','The application now requires your character name.');
+        return;
+      }
       data.type = 'job';
       submit('/applications/job', data, msgEl);
     });
