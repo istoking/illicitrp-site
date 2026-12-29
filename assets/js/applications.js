@@ -161,9 +161,9 @@
       if(!enforceMinLengths(form)) return;
 
       var data = formToObject(form);
-      if(!/^[\p{L}\p{M}.’'-]+(?: [\p{L}\p{M}.’'-]+)+$/u.test(data.character_name || '')){
+      if(!/^(?!.*\p{Default_Ignorable_Code_Point})\p{L}+(?:[’'-]\p{L}+)*(?: \p{L}+(?:[’'-]\p{L}+)*)+$/u.test((character?.value || '').normalize('NFC'))){
         if(character){
-          character.setCustomValidity('Enter the exact first and last name with a space between them.');
+          character.setCustomValidity('Use first and last names with letters and single spaces. Apostrophes and hyphens are allowed between letters.');
           character.reportValidity();
         }else showMsg(msgEl,false,'Refresh this page','The application now requires your character name.');
         return;
