@@ -544,7 +544,7 @@ main.home{padding-bottom:0}
 
 /* Ticker */
 .ticker{position:relative; z-index:3; overflow:hidden; background:var(--red); color:#0a0808; border-top:1px solid rgba(0,0,0,.25); border-bottom:1px solid rgba(0,0,0,.25)}
-.ticker-track{display:flex; width:max-content; animation:ticker 34s linear infinite}
+.ticker-track{display:flex; width:max-content; animation:ticker 136s linear infinite; will-change:transform}
 .ticker-group{display:flex; align-items:center; flex-shrink:0}
 .ticker-group span{
   display:inline-flex; align-items:center; gap:22px; padding:11px 22px 9px;
